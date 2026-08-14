@@ -3,7 +3,8 @@ services:
     build: .
     working_dir: /workspace
     env_file:
-      - .env
+      - path: .env
+        required: false
     volumes:
       # Your project — agent code, task data, and where .vis-arena/local-runs/ lands.
       - .:/workspace
