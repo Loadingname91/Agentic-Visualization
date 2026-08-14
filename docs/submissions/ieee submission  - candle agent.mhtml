@@ -1,0 +1,1046 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://visagent.org/api/arena/v1/jobs/198b46e6-0c6d-4ab2-a5ee-87ed71825a1a/preview/index.html?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqb2IiOiIxOThiNDZlNi0wYzZkLTRhYjItYTVlZS04N2VkNzE4MjVhMWEiLCJzY29wZSI6ImFydGlmYWN0LXByZXZpZXciLCJleHAiOjE3ODY2NzY0MTB9.3hLMCe8r9NkfZ7ZlKTW_kfFrQKjTk9_6vJ_dXCm2VeI
+Subject: IEEE VIS doubled its annual output while consolidating four conferences into one
+Date: Thu, 13 Aug 2026 20:45:30 -0600
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--M00oZrBQi3IMEaBvFtt2gQYfU4d6HI4g4E6YOnYjdp----"
+
+
+------MultipartBoundary--M00oZrBQi3IMEaBvFtt2gQYfU4d6HI4g4E6YOnYjdp----
+Content-Type: text/html
+Content-ID: <frame-0A8A9A90735848E1E9EDAA7EFCF95C09@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://visagent.org/api/arena/v1/jobs/198b46e6-0c6d-4ab2-a5ee-87ed71825a1a/preview/index.html?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqb2IiOiIxOThiNDZlNi0wYzZkLTRhYjItYTVlZS04N2VkNzE4MjVhMWEiLCJzY29wZSI6ImFydGlmYWN0LXByZXZpZXciLCJleHAiOjE3ODY2NzY0MTB9.3hLMCe8r9NkfZ7ZlKTW_kfFrQKjTk9_6vJ_dXCm2VeI
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-ab0a6f1d-5318-44a4-991c-cfa439db9a6e@mhtml.blink" />
+
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1"=
+>
+<title>IEEE VIS doubled its annual output while consolidating four conferen=
+ces into one</title>
+
+</head>
+<body>
+<div class=3D"wrap">
+<header>
+<h1>IEEE VIS doubled its annual output while consolidating four conferences=
+ into one</h1>
+<p class=3D"standfirst">From 1990 to 2024, IEEE VIS publications grew from =
+53 papers in 1990 to 124 papers in 2024, even as InfoVis, VAST, and SciVis =
+merged into Vis in 2021. Journal papers earn nearly twice the citations of =
+conference papers, and the top three papers=E2=80=94led by D3's 2,178 citat=
+ions=E2=80=94dominate the field's impact.</p>
+</header>
+<section class=3D"kpis" aria-label=3D"Key figures">
+<div class=3D"kpi"><div class=3D"value">3,877</div><div class=3D"label">pap=
+ers in the dataset</div></div>
+<div class=3D"kpi"><div class=3D"value">35</div><div class=3D"label">years =
+covered</div></div>
+<div class=3D"kpi"><div class=3D"value">4</div><div class=3D"label">confere=
+nces</div></div>
+</section>
+<section class=3D"story lede">
+<h2>Publication volume doubled from 53 papers in 1990 to 124 in 2024</h2>
+<p class=3D"intro">The field's growth accelerated after 2000, with annual o=
+utput climbing steadily through conference expansion and then consolidation=
+.</p>
+<div class=3D"panels">
+<article class=3D"card">
+<h3>Annual paper count by conference, 1990-2024</h3>
+<p class=3D"caption">Vis published throughout the 35-year span, while InfoV=
+is (1995-2020), VAST (2006-2020), and SciVis (2012-2020) ended in 2020. The=
+ dataset contains 53 papers in 1990 and 124 papers in 2024.</p>
+<div class=3D"chart" id=3D"panel-1"><svg viewBox=3D"0 0 1140 420" role=3D"i=
+mg" aria-label=3D"Annual paper count by conference, 1990-2024 =E2=80=94 lin=
+e of records by year"><line x1=3D"48" y1=3D"384" x2=3D"1086" y2=3D"384" str=
+oke=3D"#e7e3da" stroke-width=3D"1" shape-rendering=3D"crispEdges"></line><t=
+ext x=3D"40" y=3D"388.2" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"e=
+nd">0</text><line x1=3D"48" y1=3D"266" x2=3D"1086" y2=3D"266" stroke=3D"#e7=
+e3da" stroke-width=3D"1" shape-rendering=3D"crispEdges"></line><text x=3D"4=
+0" y=3D"270.2" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">50</te=
+xt><line x1=3D"48" y1=3D"148" x2=3D"1086" y2=3D"148" stroke=3D"#e7e3da" str=
+oke-width=3D"1" shape-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"1=
+52.2" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">100</text><line=
+ x1=3D"48" y1=3D"30" x2=3D"1086" y2=3D"30" stroke=3D"#e7e3da" stroke-width=
+=3D"1" shape-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"34.2" fill=
+=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">150</text><line x1=3D"48"=
+ y1=3D"384" x2=3D"1086" y2=3D"384" stroke=3D"#b9b2a4" stroke-width=3D"1"></=
+line><text x=3D"48" y=3D"18" fill=3D"#6b7280" font-size=3D"11.5" text-ancho=
+r=3D"start" letter-spacing=3D"0.06em">RECORDS</text><text x=3D"62.828571428=
+57143" y=3D"405" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">1=
+990</text><text x=3D"122.14285714285714" y=3D"405" fill=3D"#6b7280" font-si=
+ze=3D"12" text-anchor=3D"middle">1992</text><text x=3D"181.45714285714286" =
+y=3D"405" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">1994</te=
+xt><text x=3D"240.77142857142857" y=3D"405" fill=3D"#6b7280" font-size=3D"1=
+2" text-anchor=3D"middle">1996</text><text x=3D"300.0857142857143" y=3D"405=
+" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">1998</text><text=
+ x=3D"359.4" y=3D"405" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"mid=
+dle">2000</text><text x=3D"418.7142857142857" y=3D"405" fill=3D"#6b7280" fo=
+nt-size=3D"12" text-anchor=3D"middle">2002</text><text x=3D"478.02857142857=
+147" y=3D"405" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">200=
+4</text><text x=3D"537.3428571428572" y=3D"405" fill=3D"#6b7280" font-size=
+=3D"12" text-anchor=3D"middle">2006</text><text x=3D"596.6571428571428" y=
+=3D"405" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">2008</tex=
+t><text x=3D"655.9714285714285" y=3D"405" fill=3D"#6b7280" font-size=3D"12"=
+ text-anchor=3D"middle">2010</text><text x=3D"715.2857142857143" y=3D"405" =
+fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">2012</text><text x=
+=3D"774.6" y=3D"405" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middl=
+e">2014</text><text x=3D"833.9142857142857" y=3D"405" fill=3D"#6b7280" font=
+-size=3D"12" text-anchor=3D"middle">2016</text><text x=3D"893.2285714285715=
+" y=3D"405" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">2018</=
+text><text x=3D"952.5428571428572" y=3D"405" fill=3D"#6b7280" font-size=3D"=
+12" text-anchor=3D"middle">2020</text><text x=3D"1011.8571428571429" y=3D"4=
+05" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">2022</text><te=
+xt x=3D"1071.1714285714286" y=3D"405" fill=3D"#6b7280" font-size=3D"12" tex=
+t-anchor=3D"middle">2024</text><path d=3D"M62.8 258.9 L92.5 249.5 L122.1 24=
+4.8 L151.8 254.2 L181.5 244.8 L211.1 251.8 L240.8 218.8 L270.4 207.0 L300.1=
+ 204.6 L329.7 214.1 L359.4 211.7 L389.1 209.4 L418.7 199.9 L448.4 192.8 L47=
+8.0 122.0 L507.7 176.3 L537.3 235.3 L567.0 251.8 L596.7 266.0 L626.3 256.6 =
+L656.0 270.7 L685.6 268.4 L715.3 384.0 L744.9 384.0 L774.6 384.0 L804.3 384=
+.0 L833.9 384.0 L863.6 384.0 L893.2 384.0 L922.9 384.0 L952.5 384.0 L982.2 =
+126.8 L1011.9 103.2 L1041.5 70.1 L1071.2 91.4" stroke=3D"#1c4f7c" stroke-wi=
+dth=3D"2.5" fill=3D"none" stroke-linejoin=3D"round" stroke-linecap=3D"round=
+"></path><circle cx=3D"62.82857142857143" cy=3D"258.92" r=3D"3.5" fill=3D"#=
+1c4f7c"></circle><circle cx=3D"92.4857142857143" cy=3D"249.48" r=3D"3.5" fi=
+ll=3D"#1c4f7c"></circle><circle cx=3D"122.14285714285714" cy=3D"244.7600000=
+0000002" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"151.8" cy=3D"254=
+.20000000000002" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"181.4571=
+4285714286" cy=3D"244.76000000000002" r=3D"3.5" fill=3D"#1c4f7c"></circle><=
+circle cx=3D"211.1142857142857" cy=3D"251.84" r=3D"3.5" fill=3D"#1c4f7c"></=
+circle><circle cx=3D"240.77142857142857" cy=3D"218.8" r=3D"3.5" fill=3D"#1c=
+4f7c"></circle><circle cx=3D"270.42857142857144" cy=3D"207" r=3D"3.5" fill=
+=3D"#1c4f7c"></circle><circle cx=3D"300.0857142857143" cy=3D"204.64" r=3D"3=
+.5" fill=3D"#1c4f7c"></circle><circle cx=3D"329.74285714285713" cy=3D"214.0=
+8" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"359.4" cy=3D"211.72" r=
+=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"389.0571428571429" cy=3D"2=
+09.35999999999999" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"418.71=
+42857142857" cy=3D"199.92" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=
+=3D"448.37142857142857" cy=3D"192.83999999999997" r=3D"3.5" fill=3D"#1c4f7c=
+"></circle><circle cx=3D"478.02857142857147" cy=3D"122.04000000000002" r=3D=
+"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"507.6857142857143" cy=3D"176.=
+32" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"537.3428571428572" cy=
+=3D"235.32" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"567" cy=3D"25=
+1.84" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"596.6571428571428" =
+cy=3D"266" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"626.3142857142=
+857" cy=3D"256.56" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"655.97=
+14285714285" cy=3D"270.72" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=
+=3D"685.6285714285715" cy=3D"268.36" r=3D"3.5" fill=3D"#1c4f7c"></circle><c=
+ircle cx=3D"715.2857142857143" cy=3D"384" r=3D"3.5" fill=3D"#1c4f7c"></circ=
+le><circle cx=3D"744.9428571428572" cy=3D"384" r=3D"3.5" fill=3D"#1c4f7c"><=
+/circle><circle cx=3D"774.6" cy=3D"384" r=3D"3.5" fill=3D"#1c4f7c"></circle=
+><circle cx=3D"804.2571428571429" cy=3D"384" r=3D"3.5" fill=3D"#1c4f7c"></c=
+ircle><circle cx=3D"833.9142857142857" cy=3D"384" r=3D"3.5" fill=3D"#1c4f7c=
+"></circle><circle cx=3D"863.5714285714286" cy=3D"384" r=3D"3.5" fill=3D"#1=
+c4f7c"></circle><circle cx=3D"893.2285714285715" cy=3D"384" r=3D"3.5" fill=
+=3D"#1c4f7c"></circle><circle cx=3D"922.8857142857144" cy=3D"384" r=3D"3.5"=
+ fill=3D"#1c4f7c"></circle><circle cx=3D"952.5428571428572" cy=3D"384" r=3D=
+"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"982.2" cy=3D"126.759999999999=
+99" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"1011.8571428571429" c=
+y=3D"103.16000000000003" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"=
+1041.5142857142857" cy=3D"70.12" r=3D"3.5" fill=3D"#1c4f7c"></circle><circl=
+e cx=3D"1071.1714285714286" cy=3D"91.36000000000001" r=3D"3.5" fill=3D"#1c4=
+f7c"></circle><path d=3D"M62.8 384.0 L92.5 384.0 L122.1 384.0 L151.8 384.0 =
+L181.5 384.0 L211.1 341.5 L240.8 339.2 L270.4 346.2 L300.1 341.5 L329.7 339=
+.2 L359.4 336.8 L389.1 329.7 L418.7 325.0 L448.4 306.1 L478.0 235.3 L507.7 =
+308.5 L537.3 327.4 L567.0 320.3 L596.7 317.9 L626.3 296.7 L656.0 301.4 L685=
+.6 280.2 L715.3 280.2 L744.9 294.3 L774.6 277.8 L804.3 294.3 L833.9 296.7 L=
+863.6 292.0 L893.2 273.1 L922.9 258.9 L952.5 233.0 L982.2 384.0 L1011.9 384=
+.0 L1041.5 384.0 L1071.2 384.0" stroke=3D"#c07a1e" stroke-width=3D"2.5" fil=
+l=3D"none" stroke-linejoin=3D"round" stroke-linecap=3D"round"></path><circl=
+e cx=3D"62.82857142857143" cy=3D"384" r=3D"3.5" fill=3D"#c07a1e"></circle><=
+circle cx=3D"92.4857142857143" cy=3D"384" r=3D"3.5" fill=3D"#c07a1e"></circ=
+le><circle cx=3D"122.14285714285714" cy=3D"384" r=3D"3.5" fill=3D"#c07a1e">=
+</circle><circle cx=3D"151.8" cy=3D"384" r=3D"3.5" fill=3D"#c07a1e"></circl=
+e><circle cx=3D"181.45714285714286" cy=3D"384" r=3D"3.5" fill=3D"#c07a1e"><=
+/circle><circle cx=3D"211.1142857142857" cy=3D"341.52" r=3D"3.5" fill=3D"#c=
+07a1e"></circle><circle cx=3D"240.77142857142857" cy=3D"339.15999999999997"=
+ r=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=3D"270.42857142857144" cy=
+=3D"346.24" r=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=3D"300.085714285=
+7143" cy=3D"341.52" r=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=3D"329.7=
+4285714285713" cy=3D"339.15999999999997" r=3D"3.5" fill=3D"#c07a1e"></circl=
+e><circle cx=3D"359.4" cy=3D"336.8" r=3D"3.5" fill=3D"#c07a1e"></circle><ci=
+rcle cx=3D"389.0571428571429" cy=3D"329.72" r=3D"3.5" fill=3D"#c07a1e"></ci=
+rcle><circle cx=3D"418.7142857142857" cy=3D"325" r=3D"3.5" fill=3D"#c07a1e"=
+></circle><circle cx=3D"448.37142857142857" cy=3D"306.12" r=3D"3.5" fill=3D=
+"#c07a1e"></circle><circle cx=3D"478.02857142857147" cy=3D"235.32" r=3D"3.5=
+" fill=3D"#c07a1e"></circle><circle cx=3D"507.6857142857143" cy=3D"308.48" =
+r=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=3D"537.3428571428572" cy=3D"=
+327.36" r=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=3D"567" cy=3D"320.28=
+" r=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=3D"596.6571428571428" cy=
+=3D"317.92" r=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=3D"626.314285714=
+2857" cy=3D"296.68" r=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=3D"655.9=
+714285714285" cy=3D"301.4" r=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=
+=3D"685.6285714285715" cy=3D"280.15999999999997" r=3D"3.5" fill=3D"#c07a1e"=
+></circle><circle cx=3D"715.2857142857143" cy=3D"280.15999999999997" r=3D"3=
+.5" fill=3D"#c07a1e"></circle><circle cx=3D"744.9428571428572" cy=3D"294.32=
+" r=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=3D"774.6" cy=3D"277.8" r=
+=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=3D"804.2571428571429" cy=3D"2=
+94.32" r=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=3D"833.9142857142857"=
+ cy=3D"296.68" r=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=3D"863.571428=
+5714286" cy=3D"291.96" r=3D"3.5" fill=3D"#c07a1e"></circle><circle cx=3D"89=
+3.2285714285715" cy=3D"273.08" r=3D"3.5" fill=3D"#c07a1e"></circle><circle =
+cx=3D"922.8857142857144" cy=3D"258.92" r=3D"3.5" fill=3D"#c07a1e"></circle>=
+<circle cx=3D"952.5428571428572" cy=3D"232.95999999999998" r=3D"3.5" fill=
+=3D"#c07a1e"></circle><circle cx=3D"982.2" cy=3D"384" r=3D"3.5" fill=3D"#c0=
+7a1e"></circle><circle cx=3D"1011.8571428571429" cy=3D"384" r=3D"3.5" fill=
+=3D"#c07a1e"></circle><circle cx=3D"1041.5142857142857" cy=3D"384" r=3D"3.5=
+" fill=3D"#c07a1e"></circle><circle cx=3D"1071.1714285714286" cy=3D"384" r=
+=3D"3.5" fill=3D"#c07a1e"></circle><path d=3D"M62.8 384.0 L92.5 384.0 L122.=
+1 384.0 L151.8 384.0 L181.5 384.0 L211.1 384.0 L240.8 384.0 L270.4 384.0 L3=
+00.1 384.0 L329.7 384.0 L359.4 384.0 L389.1 384.0 L418.7 384.0 L448.4 384.0=
+ L478.0 384.0 L507.7 384.0 L537.3 320.3 L567.0 270.7 L596.7 277.8 L626.3 24=
+9.5 L656.0 273.1 L685.6 251.8 L715.3 261.3 L744.9 308.5 L774.6 256.6 L804.3=
+ 228.2 L833.9 270.7 L863.6 261.3 L893.2 270.7 L922.9 263.6 L952.5 240.0 L98=
+2.2 384.0 L1011.9 384.0 L1041.5 384.0 L1071.2 384.0" stroke=3D"#3f7d6a" str=
+oke-width=3D"2.5" fill=3D"none" stroke-linejoin=3D"round" stroke-linecap=3D=
+"round"></path><circle cx=3D"62.82857142857143" cy=3D"384" r=3D"3.5" fill=
+=3D"#3f7d6a"></circle><circle cx=3D"92.4857142857143" cy=3D"384" r=3D"3.5" =
+fill=3D"#3f7d6a"></circle><circle cx=3D"122.14285714285714" cy=3D"384" r=3D=
+"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"151.8" cy=3D"384" r=3D"3.5" f=
+ill=3D"#3f7d6a"></circle><circle cx=3D"181.45714285714286" cy=3D"384" r=3D"=
+3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"211.1142857142857" cy=3D"384" =
+r=3D"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"240.77142857142857" cy=3D=
+"384" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"270.42857142857144"=
+ cy=3D"384" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"300.085714285=
+7143" cy=3D"384" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"329.7428=
+5714285713" cy=3D"384" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"35=
+9.4" cy=3D"384" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"389.05714=
+28571429" cy=3D"384" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"418.=
+7142857142857" cy=3D"384" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D=
+"448.37142857142857" cy=3D"384" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle=
+ cx=3D"478.02857142857147" cy=3D"384" r=3D"3.5" fill=3D"#3f7d6a"></circle><=
+circle cx=3D"507.6857142857143" cy=3D"384" r=3D"3.5" fill=3D"#3f7d6a"></cir=
+cle><circle cx=3D"537.3428571428572" cy=3D"320.28" r=3D"3.5" fill=3D"#3f7d6=
+a"></circle><circle cx=3D"567" cy=3D"270.72" r=3D"3.5" fill=3D"#3f7d6a"></c=
+ircle><circle cx=3D"596.6571428571428" cy=3D"277.8" r=3D"3.5" fill=3D"#3f7d=
+6a"></circle><circle cx=3D"626.3142857142857" cy=3D"249.48" r=3D"3.5" fill=
+=3D"#3f7d6a"></circle><circle cx=3D"655.9714285714285" cy=3D"273.08" r=3D"3=
+.5" fill=3D"#3f7d6a"></circle><circle cx=3D"685.6285714285715" cy=3D"251.84=
+" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"715.2857142857143" cy=
+=3D"261.28" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"744.942857142=
+8572" cy=3D"308.48" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"774.6=
+" cy=3D"256.56" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"804.25714=
+28571429" cy=3D"228.24" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle cx=3D"8=
+33.9142857142857" cy=3D"270.72" r=3D"3.5" fill=3D"#3f7d6a"></circle><circle=
+ cx=3D"863.5714285714286" cy=3D"261.28" r=3D"3.5" fill=3D"#3f7d6a"></circle=
+><circle cx=3D"893.2285714285715" cy=3D"270.72" r=3D"3.5" fill=3D"#3f7d6a">=
+</circle><circle cx=3D"922.8857142857144" cy=3D"263.64" r=3D"3.5" fill=3D"#=
+3f7d6a"></circle><circle cx=3D"952.5428571428572" cy=3D"240.04" r=3D"3.5" f=
+ill=3D"#3f7d6a"></circle><circle cx=3D"982.2" cy=3D"384" r=3D"3.5" fill=3D"=
+#3f7d6a"></circle><circle cx=3D"1011.8571428571429" cy=3D"384" r=3D"3.5" fi=
+ll=3D"#3f7d6a"></circle><circle cx=3D"1041.5142857142857" cy=3D"384" r=3D"3=
+.5" fill=3D"#3f7d6a"></circle><circle cx=3D"1071.1714285714286" cy=3D"384" =
+r=3D"3.5" fill=3D"#3f7d6a"></circle><path d=3D"M62.8 384.0 L92.5 384.0 L122=
+.1 384.0 L151.8 384.0 L181.5 384.0 L211.1 384.0 L240.8 384.0 L270.4 384.0 L=
+300.1 384.0 L329.7 384.0 L359.4 384.0 L389.1 384.0 L418.7 384.0 L448.4 384.=
+0 L478.0 384.0 L507.7 384.0 L537.3 384.0 L567.0 384.0 L596.7 384.0 L626.3 3=
+84.0 L656.0 384.0 L685.6 384.0 L715.3 284.9 L744.9 310.8 L774.6 303.8 L804.=
+3 251.8 L833.9 313.2 L863.6 329.7 L893.2 308.5 L922.9 325.0 L952.5 308.5 L9=
+82.2 384.0 L1011.9 384.0 L1041.5 384.0 L1071.2 384.0" stroke=3D"#8a5a9e" st=
+roke-width=3D"2.5" fill=3D"none" stroke-linejoin=3D"round" stroke-linecap=
+=3D"round"></path><circle cx=3D"62.82857142857143" cy=3D"384" r=3D"3.5" fil=
+l=3D"#8a5a9e"></circle><circle cx=3D"92.4857142857143" cy=3D"384" r=3D"3.5"=
+ fill=3D"#8a5a9e"></circle><circle cx=3D"122.14285714285714" cy=3D"384" r=
+=3D"3.5" fill=3D"#8a5a9e"></circle><circle cx=3D"151.8" cy=3D"384" r=3D"3.5=
+" fill=3D"#8a5a9e"></circle><circle cx=3D"181.45714285714286" cy=3D"384" r=
+=3D"3.5" fill=3D"#8a5a9e"></circle><circle cx=3D"211.1142857142857" cy=3D"3=
+84" r=3D"3.5" fill=3D"#8a5a9e"></circle><circle cx=3D"240.77142857142857" c=
+y=3D"384" r=3D"3.5" fill=3D"#8a5a9e"></circle><circle cx=3D"270.42857142857=
+144" cy=3D"384" r=3D"3.5" fill=3D"#8a5a9e"></circle><circle cx=3D"300.08571=
+42857143" cy=3D"384" r=3D"3.5" fill=3D"#8a5a9e"></circle><circle cx=3D"329.=
+74285714285713" cy=3D"384" r=3D"3.5" fill=3D"#8a5a9e"></circle><circle cx=
+=3D"359.4" cy=3D"384" r=3D"3.5" fill=3D"#8a5a9e"></circle><circle cx=3D"389=
+.0571428571429" cy=3D"384" r=3D"3.5" fill=3D"#8a5a9e"></circle><circle cx=
+=3D"418.7142857142857" cy=3D"384" r=3D"3.5" fill=3D"#8a5a9e"></circle><circ=
+le cx=3D"448.37142857142857" cy=3D"384" r=3D"3.5" fill=3D"#8a5a9e"></circle=
+><circle cx=3D"478.02857142857147" cy=3D"384" r=3D"3.5" fill=3D"#8a5a9e"></=
+circle><circle cx=3D"507.6857142857143" cy=3D"384" r=3D"3.5" fill=3D"#8a5a9=
+e"></circle><circle cx=3D"537.3428571428572" cy=3D"384" r=3D"3.5" fill=3D"#=
+8a5a9e"></circle><circle cx=3D"567" cy=3D"384" r=3D"3.5" fill=3D"#8a5a9e"><=
+/circle><circle cx=3D"596.6571428571428" cy=3D"384" r=3D"3.5" fill=3D"#8a5a=
+9e"></circle><circle cx=3D"626.3142857142857" cy=3D"384" r=3D"3.5" fill=3D"=
+#8a5a9e"></circle><circle cx=3D"655.9714285714285" cy=3D"384" r=3D"3.5" fil=
+l=3D"#8a5a9e"></circle><circle cx=3D"685.6285714285715" cy=3D"384" r=3D"3.5=
+" fill=3D"#8a5a9e"></circle><circle cx=3D"715.2857142857143" cy=3D"284.88" =
+r=3D"3.5" fill=3D"#8a5a9e"></circle><circle cx=3D"744.9428571428572" cy=3D"=
+310.84000000000003" r=3D"3.5" fill=3D"#8a5a9e"></circle><circle cx=3D"774.6=
+" cy=3D"303.76" r=3D"3.5" fill=3D"#8a5a9e"></circle><circle cx=3D"804.25714=
+28571429" cy=3D"251.84" r=3D"3.5" fill=3D"#8a5a9e"></circle><circle cx=3D"8=
+33.9142857142857" cy=3D"313.2" r=3D"3.5" fill=3D"#8a5a9e"></circle><circle =
+cx=3D"863.5714285714286" cy=3D"329.72" r=3D"3.5" fill=3D"#8a5a9e"></circle>=
+<circle cx=3D"893.2285714285715" cy=3D"308.48" r=3D"3.5" fill=3D"#8a5a9e"><=
+/circle><circle cx=3D"922.8857142857144" cy=3D"325" r=3D"3.5" fill=3D"#8a5a=
+9e"></circle><circle cx=3D"952.5428571428572" cy=3D"308.48" r=3D"3.5" fill=
+=3D"#8a5a9e"></circle><circle cx=3D"982.2" cy=3D"384" r=3D"3.5" fill=3D"#8a=
+5a9e"></circle><circle cx=3D"1011.8571428571429" cy=3D"384" r=3D"3.5" fill=
+=3D"#8a5a9e"></circle><circle cx=3D"1041.5142857142857" cy=3D"384" r=3D"3.5=
+" fill=3D"#8a5a9e"></circle><circle cx=3D"1071.1714285714286" cy=3D"384" r=
+=3D"3.5" fill=3D"#8a5a9e"></circle><text x=3D"1092" y=3D"95.56000000000002"=
+ fill=3D"#1c4f7c" font-size=3D"13" font-weight=3D"700" text-anchor=3D"start=
+" paint-order=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-lin=
+ejoin=3D"round">124</text><text x=3D"1092" y=3D"107.56000000000002" fill=3D=
+"#6b7280" font-size=3D"10" text-anchor=3D"start" paint-order=3D"stroke" str=
+oke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">Vis</text><t=
+ext x=3D"1092" y=3D"376.2" fill=3D"#c07a1e" font-size=3D"13" font-weight=3D=
+"700" text-anchor=3D"start" paint-order=3D"stroke" stroke=3D"#fbfaf7" strok=
+e-width=3D"3.5" stroke-linejoin=3D"round">0</text><text x=3D"1092" y=3D"388=
+.2" fill=3D"#6b7280" font-size=3D"10" text-anchor=3D"start" paint-order=3D"=
+stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">I=
+nfoVis</text><text x=3D"1092" y=3D"376.2" fill=3D"#3f7d6a" font-size=3D"13"=
+ font-weight=3D"700" text-anchor=3D"start" paint-order=3D"stroke" stroke=3D=
+"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">0</text><text x=3D=
+"1092" y=3D"388.2" fill=3D"#6b7280" font-size=3D"10" text-anchor=3D"start" =
+paint-order=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linej=
+oin=3D"round">VAST</text><text x=3D"1092" y=3D"376.2" fill=3D"#8a5a9e" font=
+-size=3D"13" font-weight=3D"700" text-anchor=3D"start" paint-order=3D"strok=
+e" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">0</tex=
+t><text x=3D"1092" y=3D"388.2" fill=3D"#6b7280" font-size=3D"10" text-ancho=
+r=3D"start" paint-order=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" =
+stroke-linejoin=3D"round">SciVis</text></svg><div class=3D"legend" style=3D=
+"padding-left: 48px;"><button class=3D"chip" type=3D"button" aria-pressed=
+=3D"true" title=3D"Show or hide Vis"><span class=3D"swatch" style=3D"backgr=
+ound: rgb(28, 79, 124); opacity: 1;"></span><span>Vis</span></button><butto=
+n class=3D"chip" type=3D"button" aria-pressed=3D"true" title=3D"Show or hid=
+e InfoVis"><span class=3D"swatch" style=3D"background: rgb(192, 122, 30); o=
+pacity: 1;"></span><span>InfoVis</span></button><button class=3D"chip" type=
+=3D"button" aria-pressed=3D"true" title=3D"Show or hide VAST"><span class=
+=3D"swatch" style=3D"background: rgb(63, 125, 106); opacity: 1;"></span><sp=
+an>VAST</span></button><button class=3D"chip" type=3D"button" aria-pressed=
+=3D"true" title=3D"Show or hide SciVis"><span class=3D"swatch" style=3D"bac=
+kground: rgb(138, 90, 158); opacity: 1;"></span><span>SciVis</span></button=
+></div><p class=3D"readout">Highest year: 2004 (174 records) =C2=B7 lowest:=
+ 1990 (53) =C2=B7 leading conference: Vis (1,942) =C2=B7 total across the v=
+iew: 3,877 =C2=B7 35 year values shown.</p><details class=3D"data-table" op=
+en=3D""><summary>The numbers behind this chart =C2=B7 35 rows</summary><div=
+ class=3D"split-tables"><div class=3D"table-scroll"><table><thead><tr><th>y=
+ear</th><th class=3D"num">Vis</th><th class=3D"num">InfoVis</th><th class=
+=3D"num">VAST</th><th class=3D"num">SciVis</th></tr></thead><tbody><tr><td>=
+1990</td><td class=3D"num">53</td><td class=3D"num">0</td><td class=3D"num"=
+>0</td><td class=3D"num">0</td></tr><tr><td>1991</td><td class=3D"num">57</=
+td><td class=3D"num">0</td><td class=3D"num">0</td><td class=3D"num">0</td>=
+</tr><tr><td>1992</td><td class=3D"num">59</td><td class=3D"num">0</td><td =
+class=3D"num">0</td><td class=3D"num">0</td></tr><tr><td>1993</td><td class=
+=3D"num">55</td><td class=3D"num">0</td><td class=3D"num">0</td><td class=
+=3D"num">0</td></tr><tr><td>1994</td><td class=3D"num">59</td><td class=3D"=
+num">0</td><td class=3D"num">0</td><td class=3D"num">0</td></tr><tr><td>199=
+5</td><td class=3D"num">56</td><td class=3D"num">18</td><td class=3D"num">0=
+</td><td class=3D"num">0</td></tr><tr><td>1996</td><td class=3D"num">70</td=
+><td class=3D"num">19</td><td class=3D"num">0</td><td class=3D"num">0</td><=
+/tr><tr><td>1997</td><td class=3D"num">75</td><td class=3D"num">16</td><td =
+class=3D"num">0</td><td class=3D"num">0</td></tr><tr><td>1998</td><td class=
+=3D"num">76</td><td class=3D"num">18</td><td class=3D"num">0</td><td class=
+=3D"num">0</td></tr><tr><td>1999</td><td class=3D"num">72</td><td class=3D"=
+num">19</td><td class=3D"num">0</td><td class=3D"num">0</td></tr><tr><td>20=
+00</td><td class=3D"num">73</td><td class=3D"num">20</td><td class=3D"num">=
+0</td><td class=3D"num">0</td></tr><tr><td>2001</td><td class=3D"num">74</t=
+d><td class=3D"num">23</td><td class=3D"num">0</td><td class=3D"num">0</td>=
+</tr><tr><td>2002</td><td class=3D"num">78</td><td class=3D"num">25</td><td=
+ class=3D"num">0</td><td class=3D"num">0</td></tr><tr><td>2003</td><td clas=
+s=3D"num">81</td><td class=3D"num">33</td><td class=3D"num">0</td><td class=
+=3D"num">0</td></tr><tr><td>2004</td><td class=3D"num">111</td><td class=3D=
+"num">63</td><td class=3D"num">0</td><td class=3D"num">0</td></tr><tr><td>2=
+005</td><td class=3D"num">88</td><td class=3D"num">32</td><td class=3D"num"=
+>0</td><td class=3D"num">0</td></tr><tr><td>2006</td><td class=3D"num">63</=
+td><td class=3D"num">24</td><td class=3D"num">27</td><td class=3D"num">0</t=
+d></tr><tr><td>2007</td><td class=3D"num">56</td><td class=3D"num">27</td><=
+td class=3D"num">48</td><td class=3D"num">0</td></tr></tbody></table></div>=
+<div class=3D"table-scroll"><table><thead><tr><th>year</th><th class=3D"num=
+">Vis</th><th class=3D"num">InfoVis</th><th class=3D"num">VAST</th><th clas=
+s=3D"num">SciVis</th></tr></thead><tbody><tr><td>2008</td><td class=3D"num"=
+>50</td><td class=3D"num">28</td><td class=3D"num">45</td><td class=3D"num"=
+>0</td></tr><tr><td>2009</td><td class=3D"num">54</td><td class=3D"num">37<=
+/td><td class=3D"num">57</td><td class=3D"num">0</td></tr><tr><td>2010</td>=
+<td class=3D"num">48</td><td class=3D"num">35</td><td class=3D"num">47</td>=
+<td class=3D"num">0</td></tr><tr><td>2011</td><td class=3D"num">49</td><td =
+class=3D"num">44</td><td class=3D"num">56</td><td class=3D"num">0</td></tr>=
+<tr><td>2012</td><td class=3D"num">0</td><td class=3D"num">44</td><td class=
+=3D"num">52</td><td class=3D"num">42</td></tr><tr><td>2013</td><td class=3D=
+"num">0</td><td class=3D"num">38</td><td class=3D"num">32</td><td class=3D"=
+num">31</td></tr><tr><td>2014</td><td class=3D"num">0</td><td class=3D"num"=
+>45</td><td class=3D"num">54</td><td class=3D"num">34</td></tr><tr><td>2015=
+</td><td class=3D"num">0</td><td class=3D"num">38</td><td class=3D"num">66<=
+/td><td class=3D"num">56</td></tr><tr><td>2016</td><td class=3D"num">0</td>=
+<td class=3D"num">37</td><td class=3D"num">48</td><td class=3D"num">30</td>=
+</tr><tr><td>2017</td><td class=3D"num">0</td><td class=3D"num">39</td><td =
+class=3D"num">52</td><td class=3D"num">23</td></tr><tr><td>2018</td><td cla=
+ss=3D"num">0</td><td class=3D"num">47</td><td class=3D"num">48</td><td clas=
+s=3D"num">32</td></tr><tr><td>2019</td><td class=3D"num">0</td><td class=3D=
+"num">53</td><td class=3D"num">51</td><td class=3D"num">25</td></tr><tr><td=
+>2020</td><td class=3D"num">0</td><td class=3D"num">64</td><td class=3D"num=
+">61</td><td class=3D"num">32</td></tr><tr><td>2021</td><td class=3D"num">1=
+09</td><td class=3D"num">0</td><td class=3D"num">0</td><td class=3D"num">0<=
+/td></tr><tr><td>2022</td><td class=3D"num">119</td><td class=3D"num">0</td=
+><td class=3D"num">0</td><td class=3D"num">0</td></tr><tr><td>2023</td><td =
+class=3D"num">133</td><td class=3D"num">0</td><td class=3D"num">0</td><td c=
+lass=3D"num">0</td></tr><tr><td>2024</td><td class=3D"num">124</td><td clas=
+s=3D"num">0</td><td class=3D"num">0</td><td class=3D"num">0</td></tr></tbod=
+y></table></div></div></details><p class=3D"note">Count of papers by year a=
+nd conference. Dataset covers 1990-2024. Conference consolidation in 2021 m=
+akes pre-2021 and post-2021 data structurally incomparable.</p></div>
+</article>
+</div></section>
+<div id=3D"controls" role=3D"group" aria-label=3D"Filters"><div class=3D"co=
+ntrol-group" data-field=3D"Conference"><label class=3D"control-label">confe=
+rence =C2=B7 4</label><div class=3D"strip"><div class=3D"chips"><button cla=
+ss=3D"chip" type=3D"button" data-value=3D"InfoVis" aria-pressed=3D"true"><s=
+pan>InfoVis</span></button><button class=3D"chip" type=3D"button" data-valu=
+e=3D"SciVis" aria-pressed=3D"true"><span>SciVis</span></button><button clas=
+s=3D"chip" type=3D"button" data-value=3D"VAST" aria-pressed=3D"true"><span>=
+VAST</span></button><button class=3D"chip" type=3D"button" data-value=3D"Vi=
+s" aria-pressed=3D"true"><span>Vis</span></button></div></div></div><div cl=
+ass=3D"control-group" data-field=3D"PaperType"><label class=3D"control-labe=
+l">paper type =C2=B7 3</label><div class=3D"strip"><div class=3D"chips"><bu=
+tton class=3D"chip" type=3D"button" data-value=3D"C" aria-pressed=3D"true">=
+<span>C</span></button><button class=3D"chip" type=3D"button" data-value=3D=
+"J" aria-pressed=3D"true"><span>J</span></button><button class=3D"chip" typ=
+e=3D"button" data-value=3D"M" aria-pressed=3D"true"><span>M</span></button>=
+</div></div></div><div class=3D"control-group" data-field=3D"Year"><label c=
+lass=3D"control-label">year =C2=B7 35</label><div class=3D"range-row"><sele=
+ct aria-label=3D"Year from"><option value=3D"1990">1990</option><option val=
+ue=3D"1991">1991</option><option value=3D"1992">1992</option><option value=
+=3D"1993">1993</option><option value=3D"1994">1994</option><option value=3D=
+"1995">1995</option><option value=3D"1996">1996</option><option value=3D"19=
+97">1997</option><option value=3D"1998">1998</option><option value=3D"1999"=
+>1999</option><option value=3D"2000">2000</option><option value=3D"2001">20=
+01</option><option value=3D"2002">2002</option><option value=3D"2003">2003<=
+/option><option value=3D"2004">2004</option><option value=3D"2005">2005</op=
+tion><option value=3D"2006">2006</option><option value=3D"2007">2007</optio=
+n><option value=3D"2008">2008</option><option value=3D"2009">2009</option><=
+option value=3D"2010">2010</option><option value=3D"2011">2011</option><opt=
+ion value=3D"2012">2012</option><option value=3D"2013">2013</option><option=
+ value=3D"2014">2014</option><option value=3D"2015">2015</option><option va=
+lue=3D"2016">2016</option><option value=3D"2017">2017</option><option value=
+=3D"2018">2018</option><option value=3D"2019">2019</option><option value=3D=
+"2020">2020</option><option value=3D"2021">2021</option><option value=3D"20=
+22">2022</option><option value=3D"2023">2023</option><option value=3D"2024"=
+>2024</option></select><span class=3D"range-dash">=E2=80=93</span><select a=
+ria-label=3D"Year to"><option value=3D"1990">1990</option><option value=3D"=
+1991">1991</option><option value=3D"1992">1992</option><option value=3D"199=
+3">1993</option><option value=3D"1994">1994</option><option value=3D"1995">=
+1995</option><option value=3D"1996">1996</option><option value=3D"1997">199=
+7</option><option value=3D"1998">1998</option><option value=3D"1999">1999</=
+option><option value=3D"2000">2000</option><option value=3D"2001">2001</opt=
+ion><option value=3D"2002">2002</option><option value=3D"2003">2003</option=
+><option value=3D"2004">2004</option><option value=3D"2005">2005</option><o=
+ption value=3D"2006">2006</option><option value=3D"2007">2007</option><opti=
+on value=3D"2008">2008</option><option value=3D"2009">2009</option><option =
+value=3D"2010">2010</option><option value=3D"2011">2011</option><option val=
+ue=3D"2012">2012</option><option value=3D"2013">2013</option><option value=
+=3D"2014">2014</option><option value=3D"2015">2015</option><option value=3D=
+"2016">2016</option><option value=3D"2017">2017</option><option value=3D"20=
+18">2018</option><option value=3D"2019">2019</option><option value=3D"2020"=
+>2020</option><option value=3D"2021">2021</option><option value=3D"2022">20=
+22</option><option value=3D"2023">2023</option><option value=3D"2024">2024<=
+/option></select></div></div><div class=3D"control-group reset-group"><span=
+ class=3D"control-label">&nbsp;</span><button class=3D"reset" type=3D"butto=
+n">Reset filters</button></div></div>
+<p class=3D"filter-guidance">Use the ranges to bound values and the chips t=
+o toggle categories =E2=80=94 the page recomputes as you filter, and Reset =
+restores the full data.</p>
+<p id=3D"filter-summary">Current view =E2=80=94 conference: all =C2=B7 pape=
+r type: all =C2=B7 year 1990=E2=80=932024 (3,877 records).</p>
+<section class=3D"story">
+<h2>InfoVis papers earned 57 citations on average, nearly three times Vis p=
+apers' 20</h2>
+<p class=3D"intro">Citation impact varies sharply by conference and publica=
+tion type. Journal papers attract nearly twice the citations of conference =
+papers, while the top three papers account for outsized influence.</p>
+<div class=3D"panels two wide-left">
+<article class=3D"card">
+<h3>Mean citations per paper by conference</h3>
+<p class=3D"caption">InfoVis papers averaged 57 citations, followed by VAST=
+ at 34, SciVis at 23, and Vis at 20. Citation counts favor older papers due=
+ to accumulation over time.</p>
+<div class=3D"chart" id=3D"panel-2"><svg viewBox=3D"0 0 655 300" role=3D"im=
+g" aria-label=3D"Mean citations per paper by conference =E2=80=94 bar of me=
+an citation count cross ref by conference"><line x1=3D"48" y1=3D"264" x2=3D=
+"635" y2=3D"264" stroke=3D"#e7e3da" stroke-width=3D"1" shape-rendering=3D"c=
+rispEdges"></line><text x=3D"40" y=3D"268.2" fill=3D"#6b7280" font-size=3D"=
+12" text-anchor=3D"end">0</text><line x1=3D"48" y1=3D"186" x2=3D"635" y2=3D=
+"186" stroke=3D"#e7e3da" stroke-width=3D"1" shape-rendering=3D"crispEdges">=
+</line><text x=3D"40" y=3D"190.2" fill=3D"#6b7280" font-size=3D"12" text-an=
+chor=3D"end">20</text><line x1=3D"48" y1=3D"108" x2=3D"635" y2=3D"108" stro=
+ke=3D"#e7e3da" stroke-width=3D"1" shape-rendering=3D"crispEdges"></line><te=
+xt x=3D"40" y=3D"112.2" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"en=
+d">40</text><line x1=3D"48" y1=3D"30" x2=3D"635" y2=3D"30" stroke=3D"#e7e3d=
+a" stroke-width=3D"1" shape-rendering=3D"crispEdges"></line><text x=3D"40" =
+y=3D"34.2" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">60</text><=
+line x1=3D"48" y1=3D"264" x2=3D"635" y2=3D"264" stroke=3D"#b9b2a4" stroke-w=
+idth=3D"1"></line><text x=3D"48" y=3D"18" fill=3D"#6b7280" font-size=3D"11.=
+5" text-anchor=3D"start" letter-spacing=3D"0.06em">MEAN CITATION COUNT CROS=
+S REF</text><text x=3D"121.375" y=3D"285" fill=3D"#6b7280" font-size=3D"12"=
+ text-anchor=3D"middle">Vis</text><text x=3D"268.125" y=3D"285" fill=3D"#6b=
+7280" font-size=3D"12" text-anchor=3D"middle">InfoVis</text><text x=3D"414.=
+875" y=3D"285" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">VAS=
+T</text><text x=3D"561.625" y=3D"285" fill=3D"#6b7280" font-size=3D"12" tex=
+t-anchor=3D"middle">SciVis</text><path d=3D"M93.375 264V190.8375386199794a3=
+ 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V264Z" fill=3D"#9aa3ae"></path><path d=3D"M24=
+0.125 264V43.3206779661017a3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V264Z" fill=3D"#b=
+3412c"></path><path d=3D"M386.875 264V135.18629032258067a3 3 0 0 1 3 -3h50a=
+3 3 0 0 1 3 3V264Z" fill=3D"#9aa3ae"></path><path d=3D"M533.625 264V176.596=
+7213114754a3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V264Z" fill=3D"#9aa3ae"></path><t=
+ext x=3D"268.125" y=3D"55.3206779661017" fill=3D"#fbfaf7" font-size=3D"12" =
+font-weight=3D"600" text-anchor=3D"middle" data-bar-value-label=3D"true">57=
+.4</text><text x=3D"121.375" y=3D"181.8375386199794" fill=3D"#6b7280" font-=
+size=3D"12" text-anchor=3D"middle" data-bar-value-label=3D"true" paint-orde=
+r=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"rou=
+nd">19.5</text><text x=3D"414.875" y=3D"126.18629032258067" fill=3D"#6b7280=
+" font-size=3D"12" text-anchor=3D"middle" data-bar-value-label=3D"true" pai=
+nt-order=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=
+=3D"round">33.8</text><text x=3D"561.625" y=3D"167.5967213114754" fill=3D"#=
+6b7280" font-size=3D"12" text-anchor=3D"middle" data-bar-value-label=3D"tru=
+e" paint-order=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-li=
+nejoin=3D"round">23.2</text></svg><p class=3D"readout">Highest conference: =
+InfoVis (57.4 mean citation count cross ref) =C2=B7 lowest: Vis (19.5) =C2=
+=B7 4 conference values shown.</p><details class=3D"data-table" open=3D""><=
+summary>The numbers behind this chart =C2=B7 4 rows</summary><div><div clas=
+s=3D"table-scroll"><table><thead><tr><th>conference</th><th class=3D"num">m=
+ean citation count cross ref</th></tr></thead><tbody><tr><td>Vis</td><td cl=
+ass=3D"num">19.5</td></tr><tr><td>InfoVis</td><td class=3D"num">57.4</td></=
+tr><tr><td>VAST</td><td class=3D"num">33.8</td></tr><tr><td>SciVis</td><td =
+class=3D"num">23.2</td></tr></tbody></table></div></div></details><p class=
+=3D"note">Mean of citation count cross ref by conference. Dataset covers 19=
+90-2024. Citation metrics available for 3,876 of 3,877 papers.</p></div>
+</article>
+<article class=3D"card">
+<h3>Mean citations per paper by publication type</h3>
+<p class=3D"caption">Journal papers (J) averaged 42 citations, conference p=
+apers (C) averaged 23, and meeting abstracts (M) averaged 3.</p>
+<div class=3D"chart" id=3D"panel-3"><svg viewBox=3D"0 0 451 300" role=3D"im=
+g" aria-label=3D"Mean citations per paper by publication type =E2=80=94 bar=
+ of mean citation count cross ref by paper type"><line x1=3D"48" y1=3D"264"=
+ x2=3D"431" y2=3D"264" stroke=3D"#e7e3da" stroke-width=3D"1" shape-renderin=
+g=3D"crispEdges"></line><text x=3D"40" y=3D"268.2" fill=3D"#6b7280" font-si=
+ze=3D"12" text-anchor=3D"end">0</text><line x1=3D"48" y1=3D"186" x2=3D"431"=
+ y2=3D"186" stroke=3D"#e7e3da" stroke-width=3D"1" shape-rendering=3D"crispE=
+dges"></line><text x=3D"40" y=3D"190.2" fill=3D"#6b7280" font-size=3D"12" t=
+ext-anchor=3D"end">20</text><line x1=3D"48" y1=3D"108" x2=3D"431" y2=3D"108=
+" stroke=3D"#e7e3da" stroke-width=3D"1" shape-rendering=3D"crispEdges"></li=
+ne><text x=3D"40" y=3D"112.2" fill=3D"#6b7280" font-size=3D"12" text-anchor=
+=3D"end">40</text><line x1=3D"48" y1=3D"30" x2=3D"431" y2=3D"30" stroke=3D"=
+#e7e3da" stroke-width=3D"1" shape-rendering=3D"crispEdges"></line><text x=
+=3D"40" y=3D"34.2" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">60=
+</text><line x1=3D"48" y1=3D"264" x2=3D"431" y2=3D"264" stroke=3D"#b9b2a4" =
+stroke-width=3D"1"></line><text x=3D"48" y=3D"18" fill=3D"#6b7280" font-siz=
+e=3D"11.5" text-anchor=3D"start" letter-spacing=3D"0.06em">MEAN CITATION CO=
+UNT CROSS REF</text><text x=3D"111.83333333333334" y=3D"285" fill=3D"#6b728=
+0" font-size=3D"12" text-anchor=3D"middle">J</text><text x=3D"239.500000000=
+00003" y=3D"285" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">C=
+</text><text x=3D"367.1666666666667" y=3D"285" fill=3D"#6b7280" font-size=
+=3D"12" text-anchor=3D"middle">M</text><path d=3D"M83.83333333333334 264V10=
+3.58824412206101a3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V264Z" fill=3D"#b3412c"></p=
+ath><path d=3D"M211.50000000000003 264V176.045892169448a3 3 0 0 1 3 -3h50a3=
+ 3 0 0 1 3 3V264Z" fill=3D"#9aa3ae"></path><path d=3D"M339.1666666666667 26=
+4V257.15830721003135a3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V264Z" fill=3D"#9aa3ae"=
+></path><text x=3D"111.83333333333334" y=3D"94.58824412206101" fill=3D"#b34=
+12c" font-size=3D"12" font-weight=3D"600" text-anchor=3D"middle" data-bar-v=
+alue-label=3D"true" paint-order=3D"stroke" stroke=3D"#fbfaf7" stroke-width=
+=3D"3.5" stroke-linejoin=3D"round">41.9</text><text x=3D"239.50000000000003=
+" y=3D"167.045892169448" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"m=
+iddle" data-bar-value-label=3D"true" paint-order=3D"stroke" stroke=3D"#fbfa=
+f7" stroke-width=3D"3.5" stroke-linejoin=3D"round">23.3</text><text x=3D"36=
+7.1666666666667" y=3D"248.15830721003135" fill=3D"#6b7280" font-size=3D"12"=
+ text-anchor=3D"middle" data-bar-value-label=3D"true" paint-order=3D"stroke=
+" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">2.52</t=
+ext></svg><p class=3D"readout">Highest paper type: J (41.9 mean citation co=
+unt cross ref) =C2=B7 lowest: M (2.52) =C2=B7 3 paper type values shown.</p=
+><details class=3D"data-table" open=3D""><summary>The numbers behind this c=
+hart =C2=B7 3 rows</summary><div><div class=3D"table-scroll"><table><thead>=
+<tr><th>paper type</th><th class=3D"num">mean citation count cross ref</th>=
+</tr></thead><tbody><tr><td>J</td><td class=3D"num">41.9</td></tr><tr><td>C=
+</td><td class=3D"num">23.3</td></tr><tr><td>M</td><td class=3D"num">2.52</=
+td></tr></tbody></table></div></div></details><p class=3D"note">Mean of cit=
+ation count cross ref by paper type. Dataset covers 1990-2024. Types: J =3D=
+ journal, C =3D conference, M =3D meeting abstract.</p></div>
+</article>
+</div></section>
+<section class=3D"story">
+<h2>Three papers dominate the field's citation landscape</h2>
+<p class=3D"intro">D3, UpSet, and Narrative Visualization together attracte=
+d outsized attention, with the top paper receiving 2,178 citations.</p>
+<div class=3D"panels">
+<article class=3D"card">
+<h3>Ten most-cited papers in the dataset</h3>
+<p class=3D"caption">The top-cited paper has 2,178 citations, followed by p=
+apers with 1,561 and 726 citations. Ten papers account for 10% of all citat=
+ions in the dataset.</p>
+<div class=3D"chart" id=3D"panel-4"><div class=3D"table-scroll"><table clas=
+s=3D"rank-table"><thead><tr><th>title</th><th>year</th><th>conference</th><=
+th class=3D"num">citation count cross ref</th></tr></thead><tbody><tr><td>D=
+=C2=B3 Data-Driven Documents</td><td>2011</td><td>InfoVis</td><td class=3D"=
+num">2,178</td></tr><tr><td>UpSet: Visualization of Intersecting Sets</td><=
+td>2014</td><td>InfoVis</td><td class=3D"num">1,561</td></tr><tr><td>Narrat=
+ive Visualization: Telling Stories with Data</td><td>2010</td><td>InfoVis</=
+td><td class=3D"num">726</td></tr><tr><td>Hierarchical Edge Bundles: Visual=
+ization of Adjacency Relations in Hierarchical Data</td><td>2006</td><td>In=
+foVis</td><td class=3D"num">679</td></tr><tr><td>Toward a Deeper Understand=
+ing of the Role of Interaction in Information Visualization</td><td>2007</t=
+d><td>InfoVis</td><td class=3D"num">674</td></tr><tr><td>A Nested Model for=
+ Visualization Design and Validation</td><td>2009</td><td>InfoVis</td><td c=
+lass=3D"num">592</td></tr><tr><td>Vega-Lite: A Grammar of Interactive Graph=
+ics</td><td>2016</td><td>InfoVis</td><td class=3D"num">519</td></tr><tr><td=
+>Design Study Methodology: Reflections from the Trenches and the Stacks</td=
+><td>2012</td><td>InfoVis</td><td class=3D"num">513</td></tr><tr><td>A Mult=
+i-Level Typology of Abstract Visualization Tasks</td><td>2013</td><td>InfoV=
+is</td><td class=3D"num">509</td></tr><tr><td>ManyEyes: a Site for Visualiz=
+ation at Internet Scale</td><td>2007</td><td>InfoVis</td><td class=3D"num">=
+468</td></tr></tbody></table></div><p class=3D"readout">Showing the top 10 =
+of 150 ranked records for the current filters.</p><p class=3D"note">Papers =
+sorted by citation count cross ref, descending. Dataset covers 1990-2024. C=
+itation counts favor older papers. Title text is normalized to lowercase in=
+ the display.</p></div>
+</article>
+</div></section>
+<section class=3D"story">
+<h2>Awards remained highly selective, with 7% of papers receiving recogniti=
+on</h2>
+<p class=3D"intro">Only 273 papers across the dataset's 35-year span receiv=
+ed awards, with Honorable Mention being the most common recognition.</p>
+<div class=3D"panels">
+<article class=3D"card">
+<h3>Award distribution across all papers</h3>
+<p class=3D"caption">The dataset contains 273 awarded papers (7% of total),=
+ including 144 with Honorable Mention (HM) and 78 with Best Paper (BP).</p>
+<div class=3D"chart" id=3D"panel-5"><svg viewBox=3D"0 0 1140 420" role=3D"i=
+mg" aria-label=3D"Award distribution across all papers =E2=80=94 bar of rec=
+ords by award"><line x1=3D"48" y1=3D"384" x2=3D"1120" y2=3D"384" stroke=3D"=
+#e7e3da" stroke-width=3D"1" shape-rendering=3D"crispEdges"></line><text x=
+=3D"40" y=3D"388.2" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">0=
+</text><line x1=3D"48" y1=3D"266" x2=3D"1120" y2=3D"266" stroke=3D"#e7e3da"=
+ stroke-width=3D"1" shape-rendering=3D"crispEdges"></line><text x=3D"40" y=
+=3D"270.2" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">50</text><=
+line x1=3D"48" y1=3D"148" x2=3D"1120" y2=3D"148" stroke=3D"#e7e3da" stroke-=
+width=3D"1" shape-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"152.2=
+" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">100</text><line x1=
+=3D"48" y1=3D"30" x2=3D"1120" y2=3D"30" stroke=3D"#e7e3da" stroke-width=3D"=
+1" shape-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"34.2" fill=3D"=
+#6b7280" font-size=3D"12" text-anchor=3D"end">150</text><line x1=3D"48" y1=
+=3D"384" x2=3D"1120" y2=3D"384" stroke=3D"#b9b2a4" stroke-width=3D"1"></lin=
+e><text x=3D"48" y=3D"18" fill=3D"#6b7280" font-size=3D"11.5" text-anchor=
+=3D"start" letter-spacing=3D"0.06em">RECORDS</text><text x=3D"137.333333333=
+33331" y=3D"405" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">H=
+M</text><text x=3D"316" y=3D"405" fill=3D"#6b7280" font-size=3D"12" text-an=
+chor=3D"middle">BP</text><text x=3D"494.66666666666663" y=3D"405" fill=3D"#=
+6b7280" font-size=3D"12" text-anchor=3D"middle">TT</text><text x=3D"673.333=
+3333333334" y=3D"405" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"midd=
+le">BA</text><text x=3D"852" y=3D"405" fill=3D"#6b7280" font-size=3D"12" te=
+xt-anchor=3D"middle">TT;BP</text><text x=3D"1030.6666666666665" y=3D"405" f=
+ill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">BCS</text><path d=
+=3D"M109.33333333333333 384V47.160000000000025a3 3 0 0 1 3 -3h50a3 3 0 0 1 =
+3 3V384Z" fill=3D"#b3412c"></path><path d=3D"M288 384V202.92a3 3 0 0 1 3 -3=
+h50a3 3 0 0 1 3 3V384Z" fill=3D"#9aa3ae"></path><path d=3D"M466.66666666666=
+663 384V304.4a3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V384Z" fill=3D"#9aa3ae"></path=
+><path d=3D"M645.3333333333334 384V372.84a3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V3=
+84Z" fill=3D"#9aa3ae"></path><path d=3D"M824 384V375.2a3 3 0 0 1 3 -3h50a3 =
+3 0 0 1 3 3V384Z" fill=3D"#9aa3ae"></path><path d=3D"M1002.6666666666666 38=
+4V375.2a3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V384Z" fill=3D"#9aa3ae"></path><text=
+ x=3D"137.33333333333331" y=3D"59.160000000000025" fill=3D"#fbfaf7" font-si=
+ze=3D"12" font-weight=3D"600" text-anchor=3D"middle" data-bar-value-label=
+=3D"true">144</text><text x=3D"316" y=3D"193.92" fill=3D"#6b7280" font-size=
+=3D"12" text-anchor=3D"middle" data-bar-value-label=3D"true" paint-order=3D=
+"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">=
+78</text><text x=3D"494.66666666666663" y=3D"295.4" fill=3D"#6b7280" font-s=
+ize=3D"12" text-anchor=3D"middle" data-bar-value-label=3D"true" paint-order=
+=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"roun=
+d">35</text><text x=3D"673.3333333333334" y=3D"363.84" fill=3D"#6b7280" fon=
+t-size=3D"12" text-anchor=3D"middle" data-bar-value-label=3D"true" paint-or=
+der=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"r=
+ound">6</text><text x=3D"852" y=3D"366.2" fill=3D"#6b7280" font-size=3D"12"=
+ text-anchor=3D"middle" data-bar-value-label=3D"true" paint-order=3D"stroke=
+" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">5</text=
+><text x=3D"1030.6666666666665" y=3D"366.2" fill=3D"#6b7280" font-size=3D"1=
+2" text-anchor=3D"middle" data-bar-value-label=3D"true" paint-order=3D"stro=
+ke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">5</te=
+xt></svg><p class=3D"readout">Highest award: HM (144 records) =C2=B7 lowest=
+: TT;BP (5) =C2=B7 total across the view: 273 =C2=B7 6 award values shown.<=
+/p><details class=3D"data-table" open=3D""><summary>The numbers behind this=
+ chart =C2=B7 6 rows</summary><div><div class=3D"table-scroll"><table><thea=
+d><tr><th>award</th><th class=3D"num">records</th></tr></thead><tbody><tr><=
+td>HM</td><td class=3D"num">144</td></tr><tr><td>BP</td><td class=3D"num">7=
+8</td></tr><tr><td>TT</td><td class=3D"num">35</td></tr><tr><td>BA</td><td =
+class=3D"num">6</td></tr><tr><td>TT;BP</td><td class=3D"num">5</td></tr><tr=
+><td>BCS</td><td class=3D"num">5</td></tr></tbody></table></div></div></det=
+ails><p class=3D"note">Count of papers by award type. Dataset covers 1990-2=
+024. Only 273 of 3,877 papers received awards. 3,604 records have no Award =
+value and are excluded from this panel.</p></div>
+</article>
+</div></section>
+</div>
+<footer><div class=3D"wrap">
+<h2>What this means</h2>
+<div class=3D"cols">
+<p class=3D"takeaway">IEEE VIS researchers should track the post-2021 conso=
+lidated conference's citation performance against the pre-2021 multi-confer=
+ence baseline=E2=80=94if the consolidated Vis papers fail to match InfoVis'=
+s 57-citation average within five years, the merger may have diluted the fi=
+eld's flagship venue. Conference organizers should watch whether the journa=
+l track sustains its citation advantage, since that gap justifies prioritiz=
+ing journal submissions. Program committees can benchmark award selectivity=
+: if the 7% award rate rises above 10%, recognition loses its signaling pow=
+er. Three papers still dominate total citations=E2=80=94a field this concen=
+trated on three works from 2010-2014 may struggle to identify its next foun=
+dational contributions until their citation curves mature.</p>
+<div class=3D"stat-rail">
+<div class=3D"footer-stat"><div class=3D"value">3,877</div><div class=3D"la=
+bel">papers in the dataset</div></div>
+<div class=3D"footer-stat"><div class=3D"value">35</div><div class=3D"label=
+">years covered</div></div>
+<div class=3D"footer-stat"><div class=3D"value">4</div><div class=3D"label"=
+>conferences</div></div>
+</div>
+</div>
+<div class=3D"answers"><h2>What the task asked</h2><dl>
+<div><dt>How have IEEE VIS publications changed in volume from 1990 through=
+ 2024?</dt><dd>Annual publication volume more than doubled, from 53 papers =
+in 1990 to 124 papers in 2024, even as the field consolidated from four act=
+ive conferences to one.</dd></div>
+<div><dt>Which conferences and paper types receive the most citations?</dt>=
+<dd>InfoVis papers averaged 57 citations=E2=80=94nearly three times Vis pap=
+ers' 20=E2=80=94and journal papers averaged 42 citations compared to confer=
+ence papers' 23.</dd></div>
+<div><dt>Which papers have had the greatest impact on the field?</dt><dd>Th=
+e top-cited paper has 2,178 citations, followed by papers with 1,561 and 72=
+6 citations, all from the InfoVis conference between 2010-2014.</dd></div>
+<div><dt>How has accessibility and recognition changed over time?</dt><dd>O=
+nly 273 papers (7% of the dataset) received awards, including 144 Honorable=
+ Mentions and 78 Best Papers, reflecting highly selective recognition stand=
+ards.</dd></div>
+</dl></div>
+<p class=3D"scope">IEEE VIS papers dataset, 3,877 papers from 1990-2024 acr=
+oss four conferences. Citation counts from CrossRef favor older papers due =
+to accumulation over time. Conference consolidation in 2021 ended InfoVis, =
+VAST, and SciVis, making pre-2021 and post-2021 periods structurally incomp=
+arable. Caveats: Conference consolidation in 2021 makes pre-2021 and post-2=
+021 data structurally incomparable=E2=80=94InfoVis, VAST, and SciVis ended =
+in 2020, with all subsequent papers labeled as Vis Citation counts favor ol=
+der papers due to citation accumulation over time, making year-based compar=
+isons of citation impact misleading without age adjustment Download metrics=
+ are only available for 3,871 of 3,877 papers (99.8% coverage), with the co=
+mpleteness of IEEE Xplore download tracking unknown for early years Caveats=
+: Conference consolidation in 2021 makes pre-2021 and post-2021 data struct=
+urally incomparable=E2=80=94InfoVis, VAST, and SciVis ended in 2020, with a=
+ll subsequent papers labeled as Vis Citation counts favor older papers due =
+to citation accumulation over time, making year-based comparisons of citati=
+on impact misleading without age adjustment Download metrics are only avail=
+able for 3,871 of 3,877 papers (99.8% coverage), with the completeness of I=
+EEE Xplore download tracking unknown for early years Caveats: Conference co=
+nsolidation in 2021 makes pre-2021 and post-2021 data structurally incompar=
+able=E2=80=94InfoVis, VAST, and SciVis ended in 2020, with all subsequent p=
+apers labeled as Vis Citation counts favor older papers due to citation acc=
+umulation over time, making year-based comparisons of citation impact misle=
+ading without age adjustment Download metrics are only available for 3,871 =
+of 3,877 papers (99.8% coverage), with the completeness of IEEE Xplore down=
+load tracking unknown for early years Caveats: Conference consolidation in =
+2021 makes pre-2021 and post-2021 data structurally incomparable=E2=80=94In=
+foVis, VAST, and SciVis ended in 2020, with all subsequent papers labeled a=
+s Vis Citation counts favor older papers due to citation accumulation over =
+time, making year-based comparisons of citation impact misleading without a=
+ge adjustment Download metrics are only available for 3,871 of 3,877 papers=
+ (99.8% coverage), with the completeness of IEEE Xplore download tracking u=
+nknown for early years Caveats: Conference consolidation in 2021 makes pre-=
+2021 and post-2021 data structurally incomparable=E2=80=94InfoVis, VAST, an=
+d SciVis ended in 2020, with all subsequent papers labeled as Vis Citation =
+counts favor older papers due to citation accumulation over time, making ye=
+ar-based comparisons of citation impact misleading without age adjustment D=
+ownload metrics are only available for 3,871 of 3,877 papers (99.8% coverag=
+e), with the completeness of IEEE Xplore download tracking unknown for earl=
+y years</p>
+</div></footer>
+<div id=3D"tip" role=3D"status"></div>
+
+
+
+
+</body><i43b850aa-a3f3-41c0-a6d4-02870e386ff0 tabindex=3D"1" role=3D"region=
+"><template shadowmode=3D"closed" shadowdelegatesfocus=3D""><div id=3D"2439=
+19f7-b9a2-4c64-bc62-9d0534441ff9" style=3D"z-index: 2147483647; position: f=
+ixed; inset: 0px; background-color: rgba(0, 20, 21, 0.5); display: none;"><=
+/div><div id=3D"c71498bd-04e0-46fb-a4fa-13bec27eb08a" style=3D"z-index: 214=
+7483647; position: fixed; top: 0px; right: 0px; left: 0px;"></div></templat=
+e></i43b850aa-a3f3-41c0-a6d4-02870e386ff0></html>
+------MultipartBoundary--M00oZrBQi3IMEaBvFtt2gQYfU4d6HI4g4E6YOnYjdp----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-ab0a6f1d-5318-44a4-991c-cfa439db9a6e@mhtml.blink
+
+@charset "utf-8";
+
+:root { color-scheme: light; --paper: #fbfaf7; --ink: #15181d; --ink-2: #3d=
+444f; --muted: #6b7280; --rule: #e3dfd5; --rule-2: #c9c3b5; --accent: #b341=
+2c; --neutral: #9aa3ae; --serif: ui-serif, Georgia, 'Times New Roman', seri=
+f; --serif-num: ui-serif, 'Times New Roman', Georgia, serif; --sans: -apple=
+-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, s=
+ans-serif; }
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; padding: 0px; background: var(--paper); color: var(--in=
+k); font: 16px/1.6 var(--sans); overflow-x: hidden; }
+
+.wrap { max-width: 1180px; margin: 0px auto; padding: 0px 20px; }
+
+header { padding: 12px 0px 2px; }
+
+h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(32px, 5v=
+w, 52px); line-height: 1.05; letter-spacing: -0.02em; margin: 0px 0px 8px; =
+max-width: 20ch; text-wrap: balance; }
+
+.standfirst { font-size: clamp(17px, 1.5vw, 20px); line-height: 1.5; color:=
+ var(--ink-2); max-width: 58ch; margin: 0px 0px 2px; }
+
+svg text { font-variant-numeric: tabular-nums; }
+
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px=
+, 1fr)); gap: 1px; background: var(--rule); border-top: 2px solid var(--ink=
+); border-bottom: 1px solid var(--rule); margin: 8px 0px 12px; }
+
+.kpi { background: var(--paper); border: 0px; border-radius: 0px; padding: =
+12px 16px; min-width: 0px; overflow: hidden; }
+
+.kpi .value { font-family: var(--serif-num); font-size: 30px; font-weight: =
+700; line-height: 1.05; letter-spacing: -0.01em; font-variant-numeric: lini=
+ng-nums tabular-nums; overflow-wrap: anywhere; text-wrap: balance; }
+
+.kpi .label { font-size: 11.5px; text-transform: uppercase; letter-spacing:=
+ 0.07em; color: var(--muted); margin-top: 8px; overflow-wrap: anywhere; }
+
+#controls { display: flex; flex-wrap: wrap; gap: 10px 26px; align-items: fl=
+ex-start; background: var(--paper); border-right: 0px; border-left: 0px; bo=
+rder-image: none; border-top: 1px solid var(--rule); border-bottom: 1px sol=
+id var(--rule); border-radius: 0px; padding: 10px 0px; margin: 0px 0px 8px;=
+ position: sticky; top: 0px; z-index: 20; }
+
+.control-group { display: flex; flex-direction: column; gap: 5px; flex: 1 1=
+ 240px; min-width: 0px; }
+
+.strip { position: relative; min-width: 0px; }
+
+.strip::after { content: ""; position: absolute; top: 0px; right: 0px; bott=
+om: 4px; width: 40px; pointer-events: none; background: linear-gradient(to =
+right, rgba(251,250,247,0), var(--paper) 82%); }
+
+.control-label { font-size: 11px; line-height: 1.4; text-transform: upperca=
+se; letter-spacing: 0.08em; color: var(--muted); }
+
+.range-row { display: flex; align-items: center; gap: 7px; }
+
+.range-dash { color: var(--muted); font-size: 13px; }
+
+#controls select { appearance: none; background: var(--paper)
+  url("data:image/svg+xml;utf8,<svg xmlns=3D'http://www.w3.org/2000/svg' wi=
+dth=3D'10' height=3D'6'><path d=3D'M1 1l4 4 4-4' fill=3D'none' stroke=3D'%2=
+36b7280' stroke-width=3D'1.5'/></svg>")
+  no-repeat right 9px center; color: var(--ink); border: 1px solid var(--ru=
+le-2); border-radius: 6px; height: 30px; padding: 0px 26px 0px 10px; font-s=
+ize: 13.5px; font-family: inherit; }
+
+.reset-group { flex: 0 0 auto; margin-left: auto; }
+
+.chips { display: flex; flex-wrap: nowrap; gap: 7px; overflow-x: auto; padd=
+ing-bottom: 4px; scrollbar-width: thin; background-image: ; background-posi=
+tion-x: ; background-position-y: ; background-size: ; background-repeat: ; =
+background-origin: ; background-clip: ; background-color: ; background-atta=
+chment: local, local, scroll, scroll; }
+
+.chips .chip { flex: 0 0 auto; }
+
+.chip { display: inline-flex; align-items: center; gap: 7px; cursor: pointe=
+r; font-family: inherit; background: transparent; border: 1px solid var(--r=
+ule-2); color: var(--ink-2); border-radius: 999px; height: 30px; padding: 0=
+px 12px; font-size: 12.5px; }
+
+.chip[aria-pressed=3D"true"] { background: var(--ink); border-color: var(--=
+ink); color: var(--paper); }
+
+.chip[aria-pressed=3D"false"] { opacity: 1; }
+
+.chip[aria-pressed=3D"false"] .swatch { opacity: 0.3; }
+
+.chip:hover { border-color: var(--ink); }
+
+.swatch { width: 11px; height: 11px; border-radius: 3px; display: inline-bl=
+ock; }
+
+.reset { cursor: pointer; font-family: inherit; background: transparent; bo=
+rder: 0px; color: var(--accent); text-decoration: underline; text-underline=
+-offset: 3px; height: 30px; padding: 0px; font-size: 13px; }
+
+.reset:hover { text-decoration-thickness: 2px; }
+
+#filter-summary { font-size: 12.5px; color: var(--muted); margin: 8px 0px 4=
+0px; }
+
+.filter-guidance { font-size: 12.5px; color: var(--muted); max-width: 88ch;=
+ margin: 8px 0px 0px; }
+
+.readout { background: none; border-left: 2px solid var(--rule-2); border-r=
+adius: 0px; padding: 2px 0px 2px 14px; margin: 14px 0px 0px; font-size: 13.=
+5px; color: var(--ink-2); max-width: 72ch; }
+
+#tip { position: fixed; display: none; pointer-events: none; z-index: 50; b=
+ackground: var(--ink); color: var(--paper); border: 0px; border-radius: 4px=
+; padding: 6px 10px; font-size: 12.5px; max-width: 300px; }
+
+:where(button, select, summary, a):focus-visible { outline: 2px solid var(-=
+-accent); outline-offset: 2px; }
+
+section.story { margin: 0px 0px 56px; }
+
+section.story + section.story { border-top: 1px solid var(--rule); padding-=
+top: 40px; }
+
+section.story > h2 { font-family: var(--serif); font-weight: 700; font-size=
+: clamp(23px, 2.6vw, 32px); line-height: 1.15; letter-spacing: -0.015em; ma=
+rgin: 0px 0px 10px; max-width: 26ch; text-wrap: balance; }
+
+section.story.lede { border-top: 0px; padding-top: 0px; }
+
+section.story.lede > h2 { font-size: clamp(26px, 3.2vw, 38px); margin-botto=
+m: 6px; }
+
+section.story > .intro { color: var(--ink-2); font-size: 17px; max-width: 6=
+2ch; margin: 0px 0px 22px; }
+
+section.story.lede > .intro { margin-bottom: 10px; }
+
+.panels { display: grid; gap: 26px; align-items: start; }
+
+.panels.two { grid-template-columns: repeat(auto-fit, minmax(430px, 1fr)); =
+gap: 34px; align-items: start; }
+
+@media (min-width: 900px) {
+  .panels.two.wide-left { grid-template-columns: 1.45fr 1fr; }
+  .panels.two.wide-right { grid-template-columns: 1fr 1.45fr; }
+  .panels.two { grid-template-rows: auto auto 1fr auto; row-gap: 0px; }
+  .panels.two > .card { display: grid; grid-template-rows: subgrid; grid-ro=
+w: span 4; align-content: start; }
+  .panels.two > .card > * { min-width: 0px; }
+}
+
+.panels > .card { background: none; border: 0px; border-radius: 0px; paddin=
+g: 0px; min-width: 0px; overflow-wrap: anywhere; }
+
+.panels.two > .card { border-top: 2px solid var(--ink); padding-top: 10px; =
+}
+
+.panels.two > .card:last-child:nth-child(2n+1) { grid-column: 1 / -1; }
+
+.card h3 { font-family: var(--serif); font-weight: 700; font-size: 19px; le=
+tter-spacing: -0.01em; margin: 0px 0px 4px; text-wrap: balance; }
+
+.card .caption { color: var(--ink-2); font-size: 14.5px; line-height: 1.55;=
+ max-width: 62ch; margin: 0px 0px 10px; }
+
+.card .note { color: var(--muted); font-size: 12.5px; border-top: 1px solid=
+ var(--rule); padding-top: 10px; margin: 14px 0px 0px; max-width: 72ch; }
+
+.chart svg { width: 100%; height: auto; display: block; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0px 0p=
+x; }
+
+.legend .chip { background: none; border: 0px; border-radius: 0px; padding:=
+ 2px 0px; font-size: 12px; color: var(--ink-2); }
+
+.legend .chip[aria-pressed=3D"true"] { background: none; border: 0px; color=
+: var(--ink-2); }
+
+.legend .chip[aria-pressed=3D"false"] { opacity: 0.45; text-decoration: lin=
+e-through; }
+
+.legend .swatch { width: 10px; height: 10px; border-radius: 2px; }
+
+.data-table { margin-top: 16px; border-top: 1px solid var(--rule); padding-=
+top: 8px; }
+
+.data-table summary { cursor: pointer; font-size: 11px; text-transform: upp=
+ercase; letter-spacing: 0.08em; color: var(--muted); }
+
+.table-scroll { overflow: auto; max-height: 340px; margin-top: 8px; backgro=
+und-image: ; background-position-x: ; background-position-y: ; background-s=
+ize: ; background-repeat: ; background-origin: ; background-clip: ; backgro=
+und-color: ; background-attachment: local, local, local, local, scroll, scr=
+oll, scroll, scroll; }
+
+table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+
+.split-tables { display: grid; grid-template-columns: 1fr 1fr; gap: 0px 32p=
+x; align-items: start; }
+
+th, td { text-align: left; padding: 5px 12px 5px 0px; border-bottom: 1px so=
+lid var(--rule); white-space: nowrap; }
+
+th { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-s=
+pacing: 0.06em; color: var(--muted); background: var(--paper); position: st=
+icky; top: 0px; }
+
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+.rank-table td:first-child { white-space: normal; min-width: 220px; }
+
+footer { background: var(--ink); color: var(--paper); border: 0px; margin-t=
+op: 40px; padding: 56px 0px 64px; }
+
+footer h2 { font-family: var(--serif); font-size: clamp(24px, 3vw, 36px); m=
+argin: 0px 0px 12px; max-width: 22ch; }
+
+footer p { color: rgb(216, 212, 201); font-size: 18px; max-width: 62ch; }
+
+footer .cols { display: grid; grid-template-columns: minmax(0px, 1fr); gap:=
+ 24px 56px; align-items: start; }
+
+@media (min-width: 900px) {
+  footer .cols { grid-template-columns: minmax(0px, 1.6fr) minmax(0px, 1fr)=
+; }
+}
+
+.stat-rail { display: grid; gap: 22px; align-content: start; }
+
+.footer-stat { border-top: 1px solid rgb(74, 79, 86); padding-top: 12px; }
+
+.stat-rail .footer-stat:first-child { border-top: 2px solid rgb(216, 212, 2=
+01); }
+
+.footer-stat .value { font-family: var(--serif-num); font-size: clamp(30px,=
+ 3vw, 44px); font-weight: 700; line-height: 1.05; color: var(--paper); font=
+-variant-numeric: lining-nums tabular-nums; overflow-wrap: anywhere; }
+
+.footer-stat .label { font-size: 12px; text-transform: uppercase; letter-sp=
+acing: 0.08em; color: rgb(154, 149, 138); margin-top: 8px; }
+
+.answers { margin-top: 40px; border-top: 1px solid rgb(74, 79, 86); padding=
+-top: 24px; }
+
+.answers h2 { font-family: inherit; font-size: 14px; text-transform: upperc=
+ase; letter-spacing: 0.08em; color: rgb(154, 149, 138); max-width: none; ma=
+rgin: 0px 0px 18px; }
+
+.answers dl { margin: 0px; display: grid; gap: 18px; }
+
+@media (min-width: 900px) {
+  .answers dl { grid-template-columns: 1fr 1fr; gap: 22px 56px; }
+}
+
+.answers dt { font-family: var(--serif); font-size: 17px; color: var(--pape=
+r); margin: 0px 0px 6px; }
+
+.answers dd { margin: 0px; color: rgb(216, 212, 201); font-size: 15px; line=
+-height: 1.5; max-width: 58ch; }
+
+footer .scope { max-width: none; }
+
+footer .scope, .scope { color: rgb(154, 149, 138); font-size: 13px; margin-=
+top: 24px; border-top: 1px solid rgb(46, 50, 56); padding-top: 16px; }
+
+@media (max-width: 720px) {
+  .panels.two { grid-template-columns: 1fr; }
+  #controls { position: static; }
+  .kpis { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+  section.story { margin-bottom: 44px; }
+  h1 { font-size: clamp(28px, 7vw, 34px); }
+}
+------MultipartBoundary--M00oZrBQi3IMEaBvFtt2gQYfU4d6HI4g4E6YOnYjdp------

@@ -1,0 +1,1123 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://visagent.org/api/arena/v1/jobs/d195df3e-512d-462f-9d8c-d43509b6e393/preview/index.html?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqb2IiOiJkMTk1ZGYzZS01MTJkLTQ2MmYtOWQ4Yy1kNDM1MDliNmUzOTMiLCJzY29wZSI6ImFydGlmYWN0LXByZXZpZXciLCJleHAiOjE3ODY2NzYzNzh9.apnLX4nitkWn9TF2B-ncgvoQFmyrVvPtsFArXPA9V-I
+Subject: Sailor Shift's influence network spans 8 artists in two hops, while Oceanus Folk burst into prominence in 2029
+Date: Thu, 13 Aug 2026 20:45:04 -0600
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--qtfvmfQNlx7dztMROuGzNVAcqVFwL2KL4xb5JExM0a----"
+
+
+------MultipartBoundary--qtfvmfQNlx7dztMROuGzNVAcqVFwL2KL4xb5JExM0a----
+Content-Type: text/html
+Content-ID: <frame-3E2AAC3EE5E3A7937A34D1BC16AFB708@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://visagent.org/api/arena/v1/jobs/d195df3e-512d-462f-9d8c-d43509b6e393/preview/index.html?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqb2IiOiJkMTk1ZGYzZS01MTJkLTQ2MmYtOWQ4Yy1kNDM1MDliNmUzOTMiLCJzY29wZSI6ImFydGlmYWN0LXByZXZpZXciLCJleHAiOjE3ODY2NzYzNzh9.apnLX4nitkWn9TF2B-ncgvoQFmyrVvPtsFArXPA9V-I
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-6ed42b93-5f75-4be7-b334-0214c4ceff9e@mhtml.blink" />
+
+<meta name=3D"viewport" content=3D"width=3Ddevice-width, initial-scale=3D1"=
+>
+<title>Sailor Shift's influence network spans 8 artists in two hops, while =
+Oceanus Folk burst into prominence in 2029</title>
+
+</head>
+<body>
+<div class=3D"wrap">
+<header>
+<h1>Sailor Shift's influence network spans 8 artists in two hops, while Oce=
+anus Folk burst into prominence in 2029</h1>
+<p class=3D"standfirst">Sailor Shift absorbed influence from four upstream =
+artists with no dated links, then influenced seven artists directly and one=
+ indirectly. The Oceanus Folk genre she helped define drew 377 dated influe=
+nce edges, peaking at 56 in 2029. Three emerging artists=E2=80=94Selkie's H=
+ollow, The Brine Choir, and Arlo Sterling=E2=80=94show the recent activity =
+pattern that predicts the next wave of Oceanus Folk stars.</p>
+</header>
+<section class=3D"kpis" aria-label=3D"Key figures">
+<div class=3D"kpi"><div class=3D"value">37,857</div><div class=3D"label">ed=
+ges in the knowledge graph</div></div>
+<div class=3D"kpi"><div class=3D"value">8</div><div class=3D"label">artists=
+ in Sailor Shift's two-hop reach</div></div>
+<div class=3D"kpi"><div class=3D"value">56</div><div class=3D"label">Oceanu=
+s Folk influence edges, 2029 peak</div></div>
+</section>
+<section class=3D"story lede">
+<h2>Sailor Shift drew on four artists over her creative arc, peaking at six=
+ influence edges in 2038</h2>
+<p class=3D"intro">The focal artist's upstream influences appear as undated=
+ artist-level links, but the work-level ledger shows when she absorbed thos=
+e influences. Her 22 dated influence edges span 2024 to 2038, with the heav=
+iest borrowing in her later career.</p>
+<div class=3D"panels two wide-right">
+<article class=3D"card">
+<h3>Four artists influenced Sailor Shift at the artist level</h3>
+<p class=3D"caption">Drowned Harbor, Ivy Echos, The Fiddle &amp; The Fjord,=
+ and The Saltwater Weavers are the four documented upstream sources. Every =
+artist-level link is undated.</p>
+<div class=3D"chart" id=3D"panel-1"><div class=3D"table-scroll"><table clas=
+s=3D"rank-table"><thead><tr><th>target name</th><th>edge type</th></tr></th=
+ead><tbody><tr><td>Drowned Harbor</td><td>LyricalReferenceTo</td></tr><tr><=
+td>Ivy Echos</td><td>DirectlySamples</td></tr><tr><td>The Fiddle &amp; The =
+Fjord</td><td>InStyleOf</td></tr><tr><td>The Saltwater Weavers</td><td>InSt=
+yleOf</td></tr></tbody></table></div><p class=3D"readout">Showing the top 4=
+ of 4 ranked records for the current filters.</p><p class=3D"note">Scoped t=
+o Sailor Shift as source and influence-type edge values. Artist-level influ=
+ence edges carry no dates in this dataset. Fixed view: source name =3D Sail=
+or Shift; edge type =3D CoverOf, DirectlySamples, InStyleOf, InterpolatesFr=
+om, LyricalReferenceTo.</p></div>
+</article>
+<article class=3D"card">
+<h3>Sailor Shift's work-level influence intake peaked in 2038 with six edge=
+s</h3>
+<p class=3D"caption">The 22 dated work-level influence edges show when the =
+focal absorbed influence, with the peak year 2038 recording six edges. The =
+timeline spans 2024 to 2038.</p>
+<div class=3D"chart" id=3D"panel-2"><svg viewBox=3D"0 0 655 300" role=3D"im=
+g" aria-label=3D"Sailor Shift's work-level influence intake peaked in 2038 =
+with six edges =E2=80=94 line of records by source release date"><line x1=
+=3D"48" y1=3D"264" x2=3D"601" y2=3D"264" stroke=3D"#e7e3da" stroke-width=3D=
+"1" shape-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"268.2" fill=
+=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">0</text><line x1=3D"48" y=
+1=3D"186" x2=3D"601" y2=3D"186" stroke=3D"#e7e3da" stroke-width=3D"1" shape=
+-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"190.2" fill=3D"#6b7280=
+" font-size=3D"12" text-anchor=3D"end">2</text><line x1=3D"48" y1=3D"108" x=
+2=3D"601" y2=3D"108" stroke=3D"#e7e3da" stroke-width=3D"1" shape-rendering=
+=3D"crispEdges"></line><text x=3D"40" y=3D"112.2" fill=3D"#6b7280" font-siz=
+e=3D"12" text-anchor=3D"end">4</text><line x1=3D"48" y1=3D"30" x2=3D"601" y=
+2=3D"30" stroke=3D"#e7e3da" stroke-width=3D"1" shape-rendering=3D"crispEdge=
+s"></line><text x=3D"40" y=3D"34.2" fill=3D"#6b7280" font-size=3D"12" text-=
+anchor=3D"end">6</text><line x1=3D"48" y1=3D"264" x2=3D"601" y2=3D"264" str=
+oke=3D"#b9b2a4" stroke-width=3D"1"></line><text x=3D"48" y=3D"18" fill=3D"#=
+6b7280" font-size=3D"11.5" text-anchor=3D"start" letter-spacing=3D"0.06em">=
+RECORDS</text><text x=3D"87.5" y=3D"285" fill=3D"#6b7280" font-size=3D"12" =
+text-anchor=3D"middle">2024</text><text x=3D"166.5" y=3D"285" fill=3D"#6b72=
+80" font-size=3D"12" text-anchor=3D"middle">2028</text><text x=3D"245.5" y=
+=3D"285" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">2029</tex=
+t><text x=3D"324.5" y=3D"285" fill=3D"#6b7280" font-size=3D"12" text-anchor=
+=3D"middle">2030</text><text x=3D"403.5" y=3D"285" fill=3D"#6b7280" font-si=
+ze=3D"12" text-anchor=3D"middle">2034</text><text x=3D"482.5" y=3D"285" fil=
+l=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">2036</text><text x=3D=
+"561.5" y=3D"285" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">=
+2038</text><path d=3D"M87.5 186.0 L166.5 186.0 L245.5 186.0 L324.5 147.0 L4=
+03.5 69.0 L482.5 186.0 L561.5 30.0" stroke=3D"#1c4f7c" stroke-width=3D"2.5"=
+ fill=3D"none" stroke-linejoin=3D"round" stroke-linecap=3D"round"></path><c=
+ircle cx=3D"87.5" cy=3D"186" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=
+=3D"166.5" cy=3D"186" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"245=
+.5" cy=3D"186" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"324.5" cy=
+=3D"147" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"403.5" cy=3D"69"=
+ r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"482.5" cy=3D"186" r=3D"3=
+.5" fill=3D"#1c4f7c"></circle><circle cx=3D"561.5" cy=3D"30" r=3D"3.5" fill=
+=3D"#1c4f7c"></circle><text x=3D"607" y=3D"46.2" fill=3D"#1c4f7c" font-size=
+=3D"13" font-weight=3D"700" text-anchor=3D"start" paint-order=3D"stroke" st=
+roke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">6</text><te=
+xt x=3D"607" y=3D"58.2" fill=3D"#6b7280" font-size=3D"10" text-anchor=3D"st=
+art" paint-order=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-=
+linejoin=3D"round">records</text><circle cx=3D"561.5" cy=3D"30" r=3D"5.5" f=
+ill=3D"none" stroke=3D"#b3412c" stroke-width=3D"2"></circle><text x=3D"551.=
+5" y=3D"34.2" fill=3D"#b3412c" font-size=3D"12" font-weight=3D"600" text-an=
+chor=3D"end" paint-order=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5"=
+ stroke-linejoin=3D"round">2038 =C2=B7 6</text></svg><p class=3D"readout">H=
+ighest source release date: 2038 (6 records) =C2=B7 lowest: 2024 (2) =C2=B7=
+ total across the view: 22 =C2=B7 7 source release date values shown.</p><d=
+etails class=3D"data-table" open=3D""><summary>The numbers behind this char=
+t =C2=B7 7 rows</summary><div><div class=3D"table-scroll"><table><thead><tr=
+><th>source release date</th><th class=3D"num">records</th></tr></thead><tb=
+ody><tr><td>2024</td><td class=3D"num">2</td></tr><tr><td>2028</td><td clas=
+s=3D"num">2</td></tr><tr><td>2029</td><td class=3D"num">2</td></tr><tr><td>=
+2030</td><td class=3D"num">3</td></tr><tr><td>2034</td><td class=3D"num">5<=
+/td></tr><tr><td>2036</td><td class=3D"num">2</td></tr><tr><td>2038</td><td=
+ class=3D"num">6</td></tr></tbody></table></div></div></details><p class=3D=
+"note">Scoped to Sailor Shift's 12 works and influence-type edges. Each edg=
+e represents one work drawing on another work. Work-level edges carry relea=
+se dates; artist-level edges do not. Fixed view: source name =3D Barnacle H=
+eart, Coral Beats, Driftwood Lullaby, Electric Eel Love, Electric Reverie, =
+Fog &amp; Fiddle, Moon Over the Tide, Oceanbound, Salty Dreams, Stormsong, =
+The Kelp Forest Canticles, Tides of Echos; edge type =3D CoverOf, DirectlyS=
+amples, InStyleOf, InterpolatesFrom, LyricalReferenceTo.</p></div>
+</article>
+</div></section>
+<div id=3D"controls" role=3D"group" aria-label=3D"Filters"><div class=3D"co=
+ntrol-group" data-field=3D"source_release_date"><label class=3D"control-lab=
+el">source release date =C2=B7 60</label><div class=3D"range-row"><select a=
+ria-label=3D"source_release_date from"><option value=3D"1975">1975</option>=
+<option value=3D"1981">1981</option><option value=3D"1983">1983</option><op=
+tion value=3D"1984">1984</option><option value=3D"1985">1985</option><optio=
+n value=3D"1986">1986</option><option value=3D"1987">1987</option><option v=
+alue=3D"1988">1988</option><option value=3D"1989">1989</option><option valu=
+e=3D"1990">1990</option><option value=3D"1991">1991</option><option value=
+=3D"1992">1992</option><option value=3D"1993">1993</option><option value=3D=
+"1994">1994</option><option value=3D"1995">1995</option><option value=3D"19=
+96">1996</option><option value=3D"1997">1997</option><option value=3D"1998"=
+>1998</option><option value=3D"1999">1999</option><option value=3D"2000">20=
+00</option><option value=3D"2001">2001</option><option value=3D"2002">2002<=
+/option><option value=3D"2003">2003</option><option value=3D"2004">2004</op=
+tion><option value=3D"2005">2005</option><option value=3D"2006">2006</optio=
+n><option value=3D"2007">2007</option><option value=3D"2008">2008</option><=
+option value=3D"2009">2009</option><option value=3D"2010">2010</option><opt=
+ion value=3D"2011">2011</option><option value=3D"2012">2012</option><option=
+ value=3D"2013">2013</option><option value=3D"2014">2014</option><option va=
+lue=3D"2015">2015</option><option value=3D"2016">2016</option><option value=
+=3D"2017">2017</option><option value=3D"2018">2018</option><option value=3D=
+"2019">2019</option><option value=3D"2020">2020</option><option value=3D"20=
+21">2021</option><option value=3D"2022">2022</option><option value=3D"2023"=
+>2023</option><option value=3D"2024">2024</option><option value=3D"2025">20=
+25</option><option value=3D"2026">2026</option><option value=3D"2027">2027<=
+/option><option value=3D"2028">2028</option><option value=3D"2029">2029</op=
+tion><option value=3D"2030">2030</option><option value=3D"2031">2031</optio=
+n><option value=3D"2032">2032</option><option value=3D"2033">2033</option><=
+option value=3D"2034">2034</option><option value=3D"2035">2035</option><opt=
+ion value=3D"2036">2036</option><option value=3D"2037">2037</option><option=
+ value=3D"2038">2038</option><option value=3D"2039">2039</option></select><=
+span class=3D"range-dash">=E2=80=93</span><select aria-label=3D"source_rele=
+ase_date to"><option value=3D"1975">1975</option><option value=3D"1981">198=
+1</option><option value=3D"1983">1983</option><option value=3D"1984">1984</=
+option><option value=3D"1985">1985</option><option value=3D"1986">1986</opt=
+ion><option value=3D"1987">1987</option><option value=3D"1988">1988</option=
+><option value=3D"1989">1989</option><option value=3D"1990">1990</option><o=
+ption value=3D"1991">1991</option><option value=3D"1992">1992</option><opti=
+on value=3D"1993">1993</option><option value=3D"1994">1994</option><option =
+value=3D"1995">1995</option><option value=3D"1996">1996</option><option val=
+ue=3D"1997">1997</option><option value=3D"1998">1998</option><option value=
+=3D"1999">1999</option><option value=3D"2000">2000</option><option value=3D=
+"2001">2001</option><option value=3D"2002">2002</option><option value=3D"20=
+03">2003</option><option value=3D"2004">2004</option><option value=3D"2005"=
+>2005</option><option value=3D"2006">2006</option><option value=3D"2007">20=
+07</option><option value=3D"2008">2008</option><option value=3D"2009">2009<=
+/option><option value=3D"2010">2010</option><option value=3D"2011">2011</op=
+tion><option value=3D"2012">2012</option><option value=3D"2013">2013</optio=
+n><option value=3D"2014">2014</option><option value=3D"2015">2015</option><=
+option value=3D"2016">2016</option><option value=3D"2017">2017</option><opt=
+ion value=3D"2018">2018</option><option value=3D"2019">2019</option><option=
+ value=3D"2020">2020</option><option value=3D"2021">2021</option><option va=
+lue=3D"2022">2022</option><option value=3D"2023">2023</option><option value=
+=3D"2024">2024</option><option value=3D"2025">2025</option><option value=3D=
+"2026">2026</option><option value=3D"2027">2027</option><option value=3D"20=
+28">2028</option><option value=3D"2029">2029</option><option value=3D"2030"=
+>2030</option><option value=3D"2031">2031</option><option value=3D"2032">20=
+32</option><option value=3D"2033">2033</option><option value=3D"2034">2034<=
+/option><option value=3D"2035">2035</option><option value=3D"2036">2036</op=
+tion><option value=3D"2037">2037</option><option value=3D"2038">2038</optio=
+n><option value=3D"2039">2039</option></select></div></div><div class=3D"co=
+ntrol-group" data-field=3D"target_genre"><label class=3D"control-label">tar=
+get genre =C2=B7 27</label><div class=3D"strip"><div class=3D"chips"><butto=
+n class=3D"chip" type=3D"button" data-value=3D"(unknown)" aria-pressed=3D"t=
+rue"><span>no target genre recorded</span></button><button class=3D"chip" t=
+ype=3D"button" data-value=3D"Acoustic Folk" aria-pressed=3D"true"><span>Aco=
+ustic Folk</span></button><button class=3D"chip" type=3D"button" data-value=
+=3D"Alternative Rock" aria-pressed=3D"true"><span>Alternative Rock</span></=
+button><button class=3D"chip" type=3D"button" data-value=3D"Americana" aria=
+-pressed=3D"true"><span>Americana</span></button><button class=3D"chip" typ=
+e=3D"button" data-value=3D"Avant-Garde Folk" aria-pressed=3D"true"><span>Av=
+ant-Garde Folk</span></button><button class=3D"chip" type=3D"button" data-v=
+alue=3D"Blues Rock" aria-pressed=3D"true"><span>Blues Rock</span></button><=
+button class=3D"chip" type=3D"button" data-value=3D"Celtic Folk" aria-press=
+ed=3D"true"><span>Celtic Folk</span></button><button class=3D"chip" type=3D=
+"button" data-value=3D"Darkwave" aria-pressed=3D"true"><span>Darkwave</span=
+></button><button class=3D"chip" type=3D"button" data-value=3D"Desert Rock"=
+ aria-pressed=3D"true"><span>Desert Rock</span></button><button class=3D"ch=
+ip" type=3D"button" data-value=3D"Doom Metal" aria-pressed=3D"true"><span>D=
+oom Metal</span></button><button class=3D"chip" type=3D"button" data-value=
+=3D"Dream Pop" aria-pressed=3D"true"><span>Dream Pop</span></button><button=
+ class=3D"chip" type=3D"button" data-value=3D"Emo/Pop Punk" aria-pressed=3D=
+"true"><span>Emo/Pop Punk</span></button><button class=3D"chip" type=3D"but=
+ton" data-value=3D"Indie Folk" aria-pressed=3D"true"><span>Indie Folk</span=
+></button><button class=3D"chip" type=3D"button" data-value=3D"Indie Pop" a=
+ria-pressed=3D"true"><span>Indie Pop</span></button><button class=3D"chip" =
+type=3D"button" data-value=3D"Indie Rock" aria-pressed=3D"true"><span>Indie=
+ Rock</span></button><button class=3D"chip" type=3D"button" data-value=3D"J=
+azz Surf Rock" aria-pressed=3D"true"><span>Jazz Surf Rock</span></button><b=
+utton class=3D"chip" type=3D"button" data-value=3D"Lo-Fi Electronica" aria-=
+pressed=3D"true"><span>Lo-Fi Electronica</span></button><button class=3D"ch=
+ip" type=3D"button" data-value=3D"Oceanus Folk" aria-pressed=3D"true"><span=
+>Oceanus Folk</span></button><button class=3D"chip" type=3D"button" data-va=
+lue=3D"Post-Apocalyptic Folk" aria-pressed=3D"true"><span>Post-Apocalyptic =
+Folk</span></button><button class=3D"chip" type=3D"button" data-value=3D"Ps=
+ychedelic Rock" aria-pressed=3D"true"><span>Psychedelic Rock</span></button=
+><button class=3D"chip" type=3D"button" data-value=3D"Sea Shanties" aria-pr=
+essed=3D"true"><span>Sea Shanties</span></button><button class=3D"chip" typ=
+e=3D"button" data-value=3D"Southern Gothic Rock" aria-pressed=3D"true"><spa=
+n>Southern Gothic Rock</span></button><button class=3D"chip" type=3D"button=
+" data-value=3D"Space Rock" aria-pressed=3D"true"><span>Space Rock</span></=
+button><button class=3D"chip" type=3D"button" data-value=3D"Speed Metal" ar=
+ia-pressed=3D"true"><span>Speed Metal</span></button><button class=3D"chip"=
+ type=3D"button" data-value=3D"Symphonic Metal" aria-pressed=3D"true"><span=
+>Symphonic Metal</span></button><button class=3D"chip" type=3D"button" data=
+-value=3D"Synthpop" aria-pressed=3D"true"><span>Synthpop</span></button><bu=
+tton class=3D"chip" type=3D"button" data-value=3D"Synthwave" aria-pressed=
+=3D"true"><span>Synthwave</span></button></div></div></div><div class=3D"co=
+ntrol-group" data-field=3D"Edge Type"><label class=3D"control-label">edge t=
+ype =C2=B7 12</label><div class=3D"strip"><div class=3D"chips"><button clas=
+s=3D"chip" type=3D"button" data-value=3D"ComposerOf" aria-pressed=3D"true">=
+<span>ComposerOf</span></button><button class=3D"chip" type=3D"button" data=
+-value=3D"CoverOf" aria-pressed=3D"true"><span>CoverOf</span></button><butt=
+on class=3D"chip" type=3D"button" data-value=3D"DirectlySamples" aria-press=
+ed=3D"true"><span>DirectlySamples</span></button><button class=3D"chip" typ=
+e=3D"button" data-value=3D"DistributedBy" aria-pressed=3D"true"><span>Distr=
+ibutedBy</span></button><button class=3D"chip" type=3D"button" data-value=
+=3D"InStyleOf" aria-pressed=3D"true"><span>InStyleOf</span></button><button=
+ class=3D"chip" type=3D"button" data-value=3D"InterpolatesFrom" aria-presse=
+d=3D"true"><span>InterpolatesFrom</span></button><button class=3D"chip" typ=
+e=3D"button" data-value=3D"LyricalReferenceTo" aria-pressed=3D"true"><span>=
+LyricalReferenceTo</span></button><button class=3D"chip" type=3D"button" da=
+ta-value=3D"LyricistOf" aria-pressed=3D"true"><span>LyricistOf</span></butt=
+on><button class=3D"chip" type=3D"button" data-value=3D"MemberOf" aria-pres=
+sed=3D"true"><span>MemberOf</span></button><button class=3D"chip" type=3D"b=
+utton" data-value=3D"PerformerOf" aria-pressed=3D"true"><span>PerformerOf</=
+span></button><button class=3D"chip" type=3D"button" data-value=3D"Producer=
+Of" aria-pressed=3D"true"><span>ProducerOf</span></button><button class=3D"=
+chip" type=3D"button" data-value=3D"RecordedBy" aria-pressed=3D"true"><span=
+>RecordedBy</span></button></div></div></div><div class=3D"control-group re=
+set-group"><span class=3D"control-label">&nbsp;</span><button class=3D"rese=
+t" type=3D"button">Reset filters</button></div></div>
+<p class=3D"filter-guidance">Use the ranges to bound values and the chips t=
+o toggle categories =E2=80=94 the page recomputes as you filter, and Reset =
+restores the full data.</p>
+<p id=3D"filter-summary">Current view =E2=80=94 source release date 1975=E2=
+=80=932039 =C2=B7 target genre: all =C2=B7 edge type: all (24,651 records).=
+</p>
+<section class=3D"story">
+<h2>Sailor Shift influenced seven artists directly and one indirectly, reac=
+hing eight artists in two hops</h2>
+<p class=3D"intro">The focal artist's downstream network includes seven dir=
+ect influencees and one artist two hops away. Her most influential collabor=
+ator, Ivy Echos, also directly influenced her, creating a reciprocal creati=
+ve relationship. Eight collaborators contributed to her works, led by Maya =
+Jensen with four contribution rows.</p>
+<div class=3D"panels two">
+<article class=3D"card">
+<h3>Seven artists drew direct influence from Sailor Shift</h3>
+<p class=3D"caption">Cassette Future, Cassian Storm, Claire Holmes, Copper =
+Canyon Ghosts, Silver Veil, The Hollow Monarchs, and The Phantom Operators =
+are the seven documented downstream artists. Julia Carter is the one indire=
+ct influencee, two hops away.</p>
+<div class=3D"chart" id=3D"panel-3"><div class=3D"table-scroll"><table clas=
+s=3D"rank-table"><thead><tr><th>source name</th><th>edge type</th></tr></th=
+ead><tbody><tr><td>Cassette Future</td><td>InStyleOf</td></tr><tr><td>Cassi=
+an Storm</td><td>LyricalReferenceTo</td></tr><tr><td>Claire Holmes</td><td>=
+InterpolatesFrom</td></tr><tr><td>Copper Canyon Ghosts</td><td>DirectlySamp=
+les</td></tr><tr><td>Silver Veil</td><td>LyricalReferenceTo</td></tr><tr><t=
+d>The Hollow Monarchs</td><td>InStyleOf</td></tr><tr><td>The Phantom Operat=
+ors</td><td>InterpolatesFrom</td></tr></tbody></table></div><p class=3D"rea=
+dout">Showing the top 7 of 7 ranked records for the current filters.</p><p =
+class=3D"note">Scoped to Sailor Shift as target and influence-type edges. T=
+he indirect tier row for Julia Carter appears in a separate table. Fixed vi=
+ew: target name =3D Sailor Shift; edge type =3D CoverOf, DirectlySamples, I=
+nStyleOf, InterpolatesFrom, LyricalReferenceTo.</p></div>
+</article>
+<article class=3D"card">
+<h3>Maya Jensen led Sailor Shift's collaborators with four contribution row=
+s</h3>
+<p class=3D"caption">Eight collaborators contributed to Sailor Shift's work=
+s. Maya Jensen recorded four contribution rows on shared works, while seven=
+ others=E2=80=94Arlo Sterling, Beatrice Albright, Cassian Rae, Daniel O'Con=
+nell, Elara May, Ivy Echos, and Jade Thompson=E2=80=94each recorded three.<=
+/p>
+<div class=3D"chart" id=3D"panel-4"><svg viewBox=3D"0 0 553 300" role=3D"im=
+g" aria-label=3D"Maya Jensen led Sailor Shift's collaborators with four con=
+tribution rows =E2=80=94 bar of records by source name"><line x1=3D"48" y1=
+=3D"210.924" x2=3D"533" y2=3D"210.924" stroke=3D"#e7e3da" stroke-width=3D"1=
+" shape-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"215.124" fill=
+=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">0</text><line x1=3D"48" y=
+1=3D"120.462" x2=3D"533" y2=3D"120.462" stroke=3D"#e7e3da" stroke-width=3D"=
+1" shape-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"124.662" fill=
+=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">2</text><line x1=3D"48" y=
+1=3D"30" x2=3D"533" y2=3D"30" stroke=3D"#e7e3da" stroke-width=3D"1" shape-r=
+endering=3D"crispEdges"></line><text x=3D"40" y=3D"34.2" fill=3D"#6b7280" f=
+ont-size=3D"12" text-anchor=3D"end">4</text><line x1=3D"48" y1=3D"210.924" =
+x2=3D"533" y2=3D"210.924" stroke=3D"#b9b2a4" stroke-width=3D"1"></line><tex=
+t x=3D"48" y=3D"18" fill=3D"#6b7280" font-size=3D"11.5" text-anchor=3D"star=
+t" letter-spacing=3D"0.06em">RECORDS</text><text x=3D"78.3125" y=3D"225.924=
+" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end" transform=3D"rotate=
+(-35 78.3125 225.924)">Maya Jensen</text><text x=3D"138.9375" y=3D"225.924"=
+ fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end" transform=3D"rotate(=
+-35 138.9375 225.924)">Arlo Sterling</text><text x=3D"199.5625" y=3D"225.92=
+4" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end" transform=3D"rotat=
+e(-35 199.5625 225.924)">Elara May</text><text x=3D"260.1875" y=3D"225.924"=
+ fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end" transform=3D"rotate(=
+-35 260.1875 225.924)">Cassian Rae</text><text x=3D"320.8125" y=3D"225.924"=
+ fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end" transform=3D"rotate(=
+-35 320.8125 225.924)">Jade Thompson</text><text x=3D"381.4375" y=3D"225.92=
+4" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end" transform=3D"rotat=
+e(-35 381.4375 225.924)">Ivy Echos</text><text x=3D"442.0625" y=3D"225.924"=
+ fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end" transform=3D"rotate(=
+-35 442.0625 225.924)">Beatrice Albright</text><text x=3D"502.6875" y=3D"22=
+5.924" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end" transform=3D"r=
+otate(-35 502.6875 225.924)">Daniel O'Connell</text><path d=3D"M54.66875 21=
+0.924V33a3 3 0 0 1 3 -3h41.2875a3 3 0 0 1 3 3V210.924Z" fill=3D"#b3412c"></=
+path><path d=3D"M115.29375 210.924V78.231a3 3 0 0 1 3 -3h41.2875a3 3 0 0 1 =
+3 3V210.924Z" fill=3D"#9aa3ae"></path><path d=3D"M175.91875 210.924V78.231a=
+3 3 0 0 1 3 -3h41.2875a3 3 0 0 1 3 3V210.924Z" fill=3D"#9aa3ae"></path><pat=
+h d=3D"M236.54375 210.924V78.231a3 3 0 0 1 3 -3h41.2875a3 3 0 0 1 3 3V210.9=
+24Z" fill=3D"#9aa3ae"></path><path d=3D"M297.16875 210.924V78.231a3 3 0 0 1=
+ 3 -3h41.2875a3 3 0 0 1 3 3V210.924Z" fill=3D"#9aa3ae"></path><path d=3D"M3=
+57.79375 210.924V78.231a3 3 0 0 1 3 -3h41.2875a3 3 0 0 1 3 3V210.924Z" fill=
+=3D"#9aa3ae"></path><path d=3D"M418.41875 210.924V78.231a3 3 0 0 1 3 -3h41.=
+2875a3 3 0 0 1 3 3V210.924Z" fill=3D"#9aa3ae"></path><path d=3D"M479.04375 =
+210.924V78.231a3 3 0 0 1 3 -3h41.2875a3 3 0 0 1 3 3V210.924Z" fill=3D"#9aa3=
+ae"></path><text x=3D"78.3125" y=3D"45" fill=3D"#fbfaf7" font-size=3D"12" f=
+ont-weight=3D"600" text-anchor=3D"middle" data-bar-value-label=3D"true">4</=
+text><text x=3D"138.9375" y=3D"69.231" fill=3D"#6b7280" font-size=3D"12" te=
+xt-anchor=3D"middle" data-bar-value-label=3D"true" paint-order=3D"stroke" s=
+troke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">3</text><t=
+ext x=3D"199.5625" y=3D"69.231" fill=3D"#6b7280" font-size=3D"12" text-anch=
+or=3D"middle" data-bar-value-label=3D"true" paint-order=3D"stroke" stroke=
+=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">3</text><text x=
+=3D"260.1875" y=3D"69.231" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D=
+"middle" data-bar-value-label=3D"true" paint-order=3D"stroke" stroke=3D"#fb=
+faf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">3</text><text x=3D"320=
+.8125" y=3D"69.231" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle=
+" data-bar-value-label=3D"true" paint-order=3D"stroke" stroke=3D"#fbfaf7" s=
+troke-width=3D"3.5" stroke-linejoin=3D"round">3</text><text x=3D"381.4375" =
+y=3D"69.231" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle" data-=
+bar-value-label=3D"true" paint-order=3D"stroke" stroke=3D"#fbfaf7" stroke-w=
+idth=3D"3.5" stroke-linejoin=3D"round">3</text><text x=3D"442.0625" y=3D"69=
+.231" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle" data-bar-val=
+ue-label=3D"true" paint-order=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D=
+"3.5" stroke-linejoin=3D"round">3</text><text x=3D"502.6875" y=3D"69.231" f=
+ill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle" data-bar-value-labe=
+l=3D"true" paint-order=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" s=
+troke-linejoin=3D"round">3</text></svg><p class=3D"readout">Highest source =
+name: Maya Jensen (4 records) =C2=B7 lowest: Arlo Sterling (3) =C2=B7 total=
+ across the view: 25 =C2=B7 8 source name values shown.</p><details class=
+=3D"data-table" open=3D""><summary>The numbers behind this chart =C2=B7 8 r=
+ows</summary><div><div class=3D"table-scroll"><table><thead><tr><th>source =
+name</th><th class=3D"num">records</th></tr></thead><tbody><tr><td>Maya Jen=
+sen</td><td class=3D"num">4</td></tr><tr><td>Arlo Sterling</td><td class=3D=
+"num">3</td></tr><tr><td>Elara May</td><td class=3D"num">3</td></tr><tr><td=
+>Cassian Rae</td><td class=3D"num">3</td></tr><tr><td>Jade Thompson</td><td=
+ class=3D"num">3</td></tr><tr><td>Ivy Echos</td><td class=3D"num">3</td></t=
+r><tr><td>Beatrice Albright</td><td class=3D"num">3</td></tr><tr><td>Daniel=
+ O'Connell</td><td class=3D"num">3</td></tr></tbody></table></div></div></d=
+etails><p class=3D"note">Scoped to named collaborators, shared works with S=
+ailor Shift, and contribution-type edges. Each bar counts contribution rows=
+ on those shared works. Fixed view: source name =3D Maya Jensen, Arlo Sterl=
+ing, Beatrice Albright, Cassian Rae, Daniel O'Connell, Elara May, Ivy Echos=
+, Jade Thompson; target name =3D Artificial Sunsets, Ballads for the Low Ti=
+de, Drifting Between the Stars and the Sea, Electric Reverie, Luminescent T=
+ides, Shoreline Sonnets, Submerged Sonatas, The Kelp Forest Canticles, Tide=
+sworn Ballads; edge type =3D ComposerOf, LyricistOf, PerformerOf, ProducerO=
+f.</p></div>
+</article>
+</div></section>
+<section class=3D"story">
+<h2>Oceanus Folk influence burst in 2029 with 56 edges, drawing most heavil=
+y from Indie Folk</h2>
+<p class=3D"intro">The genre's dated influence edges peaked sharply in 2029=
+ with 56 edges in that single year. Oceanus Folk draws contemporary inspira=
+tion from five genres, led by Indie Folk at 100 edges. The top influenced a=
+rtists are Xia Cui with seven contribution rows on influenced works, follow=
+ed by Xiuying Li and Crimson Theorem at five each.</p>
+<div class=3D"panels two wide-left">
+<article class=3D"card">
+<h3>Oceanus Folk influence peaked in 2029 with 56 edges, not a gradual rise=
+</h3>
+<p class=3D"caption">The genre's dated downstream influence edges show a bu=
+rst pattern, with 2029 recording 56 edges=E2=80=94the highest single year. =
+This is a sharp peak, not a steady climb.</p>
+<div class=3D"chart" id=3D"panel-5"><svg viewBox=3D"0 0 655 300" role=3D"im=
+g" aria-label=3D"Oceanus Folk influence peaked in 2029 with 56 edges, not a=
+ gradual rise =E2=80=94 line of records by source release date"><line x1=3D=
+"48" y1=3D"214.752" x2=3D"601" y2=3D"214.752" stroke=3D"#e7e3da" stroke-wid=
+th=3D"1" shape-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"218.952"=
+ fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">0</text><line x1=3D"=
+48" y1=3D"153.168" x2=3D"601" y2=3D"153.168" stroke=3D"#e7e3da" stroke-widt=
+h=3D"1" shape-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"157.368" =
+fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">20</text><line x1=3D"=
+48" y1=3D"91.584" x2=3D"601" y2=3D"91.584" stroke=3D"#e7e3da" stroke-width=
+=3D"1" shape-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"95.784" fi=
+ll=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">40</text><line x1=3D"48=
+" y1=3D"30" x2=3D"601" y2=3D"30" stroke=3D"#e7e3da" stroke-width=3D"1" shap=
+e-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"34.2" fill=3D"#6b7280=
+" font-size=3D"12" text-anchor=3D"end">60</text><line x1=3D"48" y1=3D"214.7=
+52" x2=3D"601" y2=3D"214.752" stroke=3D"#b9b2a4" stroke-width=3D"1"></line>=
+<text x=3D"48" y=3D"18" fill=3D"#6b7280" font-size=3D"11.5" text-anchor=3D"=
+start" letter-spacing=3D"0.06em">RECORDS</text><text x=3D"58.24074074074074=
+" y=3D"235.752" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">20=
+04</text><text x=3D"119.68518518518519" y=3D"235.752" fill=3D"#6b7280" font=
+-size=3D"12" text-anchor=3D"middle">2010</text><text x=3D"181.1296296296296=
+2" y=3D"235.752" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">2=
+016</text><text x=3D"242.57407407407405" y=3D"235.752" fill=3D"#6b7280" fon=
+t-size=3D"12" text-anchor=3D"middle">2019</text><text x=3D"304.018518518518=
+53" y=3D"235.752" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">=
+2022</text><text x=3D"365.462962962963" y=3D"235.752" fill=3D"#6b7280" font=
+-size=3D"12" text-anchor=3D"middle">2025</text><text x=3D"426.9074074074074=
+" y=3D"235.752" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">20=
+28</text><text x=3D"488.35185185185185" y=3D"235.752" fill=3D"#6b7280" font=
+-size=3D"12" text-anchor=3D"middle">2031</text><text x=3D"549.7962962962963=
+" y=3D"235.752" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">20=
+35</text><text x=3D"590.7592592592592" y=3D"235.752" fill=3D"#6b7280" font-=
+size=3D"12" text-anchor=3D"middle">2038</text><path d=3D"M58.2 211.7 L78.7 =
+205.5 L99.2 211.7 L119.7 193.2 L140.2 208.6 L160.6 190.1 L181.1 211.7 L201.=
+6 150.1 L222.1 202.4 L242.6 205.5 L263.1 168.6 L283.5 202.4 L304.0 177.8 L3=
+24.5 45.4 L345.0 168.6 L365.5 171.6 L385.9 60.8 L406.4 70.0 L426.9 122.4 L4=
+47.4 42.3 L467.9 159.3 L488.4 202.4 L508.8 211.7 L529.3 208.6 L549.8 211.7 =
+L570.3 211.7 L590.8 211.7" stroke=3D"#1c4f7c" stroke-width=3D"2.5" fill=3D"=
+none" stroke-linejoin=3D"round" stroke-linecap=3D"round"></path><circle cx=
+=3D"58.24074074074074" cy=3D"211.6728" r=3D"3.5" fill=3D"#1c4f7c"></circle>=
+<circle cx=3D"78.72222222222223" cy=3D"205.51440000000002" r=3D"3.5" fill=
+=3D"#1c4f7c"></circle><circle cx=3D"99.2037037037037" cy=3D"211.6728" r=3D"=
+3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"119.68518518518519" cy=3D"193.=
+19760000000002" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"140.16666=
+666666666" cy=3D"208.5936" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=
+=3D"160.64814814814812" cy=3D"190.1184" r=3D"3.5" fill=3D"#1c4f7c"></circle=
+><circle cx=3D"181.12962962962962" cy=3D"211.6728" r=3D"3.5" fill=3D"#1c4f7=
+c"></circle><circle cx=3D"201.61111111111111" cy=3D"150.0888" r=3D"3.5" fil=
+l=3D"#1c4f7c"></circle><circle cx=3D"222.09259259259258" cy=3D"202.4352" r=
+=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"242.57407407407405" cy=3D"=
+205.51440000000002" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"263.0=
+5555555555554" cy=3D"168.56400000000002" r=3D"3.5" fill=3D"#1c4f7c"></circl=
+e><circle cx=3D"283.53703703703707" cy=3D"202.4352" r=3D"3.5" fill=3D"#1c4f=
+7c"></circle><circle cx=3D"304.01851851851853" cy=3D"177.8016" r=3D"3.5" fi=
+ll=3D"#1c4f7c"></circle><circle cx=3D"324.5" cy=3D"45.396000000000015" r=3D=
+"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"344.9814814814815" cy=3D"168.=
+56400000000002" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"365.46296=
+2962963" cy=3D"171.6432" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"=
+385.94444444444446" cy=3D"60.792" r=3D"3.5" fill=3D"#1c4f7c"></circle><circ=
+le cx=3D"406.4259259259259" cy=3D"70.02960000000002" r=3D"3.5" fill=3D"#1c4=
+f7c"></circle><circle cx=3D"426.9074074074074" cy=3D"122.376" r=3D"3.5" fil=
+l=3D"#1c4f7c"></circle><circle cx=3D"447.3888888888889" cy=3D"42.3168" r=3D=
+"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"467.8703703703704" cy=3D"159.=
+3264" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"488.35185185185185"=
+ cy=3D"202.4352" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=3D"508.8333=
+3333333337" cy=3D"211.6728" r=3D"3.5" fill=3D"#1c4f7c"></circle><circle cx=
+=3D"529.3148148148149" cy=3D"208.5936" r=3D"3.5" fill=3D"#1c4f7c"></circle>=
+<circle cx=3D"549.7962962962963" cy=3D"211.6728" r=3D"3.5" fill=3D"#1c4f7c"=
+></circle><circle cx=3D"570.2777777777778" cy=3D"211.6728" r=3D"3.5" fill=
+=3D"#1c4f7c"></circle><circle cx=3D"590.7592592592592" cy=3D"211.6728" r=3D=
+"3.5" fill=3D"#1c4f7c"></circle><text x=3D"607" y=3D"206.952" fill=3D"#1c4f=
+7c" font-size=3D"13" font-weight=3D"700" text-anchor=3D"start" paint-order=
+=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"roun=
+d">1</text><text x=3D"607" y=3D"218.952" fill=3D"#6b7280" font-size=3D"10" =
+text-anchor=3D"start" paint-order=3D"stroke" stroke=3D"#fbfaf7" stroke-widt=
+h=3D"3.5" stroke-linejoin=3D"round">record</text><circle cx=3D"447.38888888=
+88889" cy=3D"42.3168" r=3D"5.5" fill=3D"none" stroke=3D"#b3412c" stroke-wid=
+th=3D"2"></circle><text x=3D"437.3888888888889" y=3D"46.5168" fill=3D"#b341=
+2c" font-size=3D"12" font-weight=3D"600" text-anchor=3D"end" paint-order=3D=
+"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">=
+2029 =C2=B7 56</text></svg><p class=3D"readout">Highest source release date=
+: 2029 (56 records) =C2=B7 lowest: 2004 (1) =C2=B7 total across the view: 3=
+77 =C2=B7 27 source release date values shown.</p><details class=3D"data-ta=
+ble" open=3D""><summary>The numbers behind this chart =C2=B7 27 rows</summa=
+ry><div class=3D"split-tables"><div class=3D"table-scroll"><table><thead><t=
+r><th>source release date</th><th class=3D"num">records</th></tr></thead><t=
+body><tr><td>2004</td><td class=3D"num">1</td></tr><tr><td>2007</td><td cla=
+ss=3D"num">3</td></tr><tr><td>2009</td><td class=3D"num">1</td></tr><tr><td=
+>2010</td><td class=3D"num">7</td></tr><tr><td>2012</td><td class=3D"num">2=
+</td></tr><tr><td>2013</td><td class=3D"num">8</td></tr><tr><td>2016</td><t=
+d class=3D"num">1</td></tr><tr><td>2017</td><td class=3D"num">21</td></tr><=
+tr><td>2018</td><td class=3D"num">4</td></tr><tr><td>2019</td><td class=3D"=
+num">3</td></tr><tr><td>2020</td><td class=3D"num">15</td></tr><tr><td>2021=
+</td><td class=3D"num">4</td></tr><tr><td>2022</td><td class=3D"num">12</td=
+></tr><tr><td>2023</td><td class=3D"num">55</td></tr></tbody></table></div>=
+<div class=3D"table-scroll"><table><thead><tr><th>source release date</th><=
+th class=3D"num">records</th></tr></thead><tbody><tr><td>2024</td><td class=
+=3D"num">15</td></tr><tr><td>2025</td><td class=3D"num">14</td></tr><tr><td=
+>2026</td><td class=3D"num">50</td></tr><tr><td>2027</td><td class=3D"num">=
+47</td></tr><tr><td>2028</td><td class=3D"num">30</td></tr><tr><td>2029</td=
+><td class=3D"num">56</td></tr><tr><td>2030</td><td class=3D"num">18</td></=
+tr><tr><td>2031</td><td class=3D"num">4</td></tr><tr><td>2033</td><td class=
+=3D"num">1</td></tr><tr><td>2034</td><td class=3D"num">2</td></tr><tr><td>2=
+035</td><td class=3D"num">1</td></tr><tr><td>2037</td><td class=3D"num">1</=
+td></tr><tr><td>2038</td><td class=3D"num">1</td></tr></tbody></table></div=
+></div></details><p class=3D"note">Scoped to Oceanus Folk as target genre a=
+nd influence-type edges. Each edge represents one work influencing another.=
+ The timeline spans the data's recorded years. Fixed view: target genre =3D=
+ Oceanus Folk; edge type =3D CoverOf, DirectlySamples, InStyleOf, Interpola=
+tesFrom, LyricalReferenceTo.</p></div>
+</article>
+<article class=3D"card">
+<h3>Oceanus Folk draws most from Indie Folk at 100 influence edges</h3>
+<p class=3D"caption">The genre's contemporary inspiration sources are Indie=
+ Folk with 100 edges, Synthwave with 19, Dream Pop with 15, Doom Metal with=
+ 14, and Psychedelic Rock with 12.</p>
+<div class=3D"chart" id=3D"panel-6"><svg viewBox=3D"0 0 451 300" role=3D"im=
+g" aria-label=3D"Oceanus Folk draws most from Indie Folk at 100 influence e=
+dges =E2=80=94 bar of records by target genre"><line x1=3D"48" y1=3D"214.75=
+2" x2=3D"431" y2=3D"214.752" stroke=3D"#e7e3da" stroke-width=3D"1" shape-re=
+ndering=3D"crispEdges"></line><text x=3D"40" y=3D"218.952" fill=3D"#6b7280"=
+ font-size=3D"12" text-anchor=3D"end">0</text><line x1=3D"48" y1=3D"122.376=
+" x2=3D"431" y2=3D"122.376" stroke=3D"#e7e3da" stroke-width=3D"1" shape-ren=
+dering=3D"crispEdges"></line><text x=3D"40" y=3D"126.57600000000001" fill=
+=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">50</text><line x1=3D"48" =
+y1=3D"30" x2=3D"431" y2=3D"30" stroke=3D"#e7e3da" stroke-width=3D"1" shape-=
+rendering=3D"crispEdges"></line><text x=3D"40" y=3D"34.2" fill=3D"#6b7280" =
+font-size=3D"12" text-anchor=3D"end">100</text><line x1=3D"48" y1=3D"214.75=
+2" x2=3D"431" y2=3D"214.752" stroke=3D"#b9b2a4" stroke-width=3D"1"></line><=
+text x=3D"48" y=3D"18" fill=3D"#6b7280" font-size=3D"11.5" text-anchor=3D"s=
+tart" letter-spacing=3D"0.06em">RECORDS</text><text x=3D"86.3" y=3D"229.752=
+" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end" transform=3D"rotate=
+(-35 86.3 229.752)">Indie Folk</text><text x=3D"162.89999999999998" y=3D"22=
+9.752" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end" transform=3D"r=
+otate(-35 162.89999999999998 229.752)">Synthwave</text><text x=3D"239.5" y=
+=3D"229.752" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end" transfor=
+m=3D"rotate(-35 239.5 229.752)">Dream Pop</text><text x=3D"316.099999999999=
+97" y=3D"229.752" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end" tra=
+nsform=3D"rotate(-35 316.09999999999997 229.752)">Doom Metal</text><text x=
+=3D"392.7" y=3D"229.752" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"e=
+nd" transform=3D"rotate(-35 392.7 229.752)">Psychedelic Rock</text><path d=
+=3D"M58.3 214.752V33a3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V214.752Z" fill=3D"#b34=
+12c"></path><path d=3D"M134.89999999999998 214.752V182.64912a3 3 0 0 1 3 -3=
+h50a3 3 0 0 1 3 3V214.752Z" fill=3D"#9aa3ae"></path><path d=3D"M211.5 214.7=
+52V190.0392a3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V214.752Z" fill=3D"#9aa3ae"></pa=
+th><path d=3D"M288.09999999999997 214.752V191.88672a3 3 0 0 1 3 -3h50a3 3 0=
+ 0 1 3 3V214.752Z" fill=3D"#9aa3ae"></path><path d=3D"M364.7 214.752V195.58=
+176a3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V214.752Z" fill=3D"#9aa3ae"></path><text=
+ x=3D"86.3" y=3D"45" fill=3D"#fbfaf7" font-size=3D"12" font-weight=3D"600" =
+text-anchor=3D"middle" data-bar-value-label=3D"true">100</text><text x=3D"1=
+62.89999999999998" y=3D"173.64912" fill=3D"#6b7280" font-size=3D"12" text-a=
+nchor=3D"middle" data-bar-value-label=3D"true" paint-order=3D"stroke" strok=
+e=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">19</text><text=
+ x=3D"239.5" y=3D"181.0392" fill=3D"#6b7280" font-size=3D"12" text-anchor=
+=3D"middle" data-bar-value-label=3D"true" paint-order=3D"stroke" stroke=3D"=
+#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">15</text><text x=3D=
+"316.09999999999997" y=3D"182.88672" fill=3D"#6b7280" font-size=3D"12" text=
+-anchor=3D"middle" data-bar-value-label=3D"true" paint-order=3D"stroke" str=
+oke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">14</text><te=
+xt x=3D"392.7" y=3D"186.58176" fill=3D"#6b7280" font-size=3D"12" text-ancho=
+r=3D"middle" data-bar-value-label=3D"true" paint-order=3D"stroke" stroke=3D=
+"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">12</text></svg><p =
+class=3D"readout">Highest target genre: Indie Folk (100 records) =C2=B7 low=
+est: Psychedelic Rock (12) =C2=B7 total across the view: 160 =C2=B7 5 targe=
+t genre values shown.</p><details class=3D"data-table" open=3D""><summary>T=
+he numbers behind this chart =C2=B7 5 rows</summary><div><div class=3D"tabl=
+e-scroll"><table><thead><tr><th>target genre</th><th class=3D"num">records<=
+/th></tr></thead><tbody><tr><td>Indie Folk</td><td class=3D"num">100</td></=
+tr><tr><td>Synthwave</td><td class=3D"num">19</td></tr><tr><td>Dream Pop</t=
+d><td class=3D"num">15</td></tr><tr><td>Doom Metal</td><td class=3D"num">14=
+</td></tr><tr><td>Psychedelic Rock</td><td class=3D"num">12</td></tr></tbod=
+y></table></div></div></details><p class=3D"note">Scoped to Oceanus Folk as=
+ source genre, five target genres, and influence-type edges. Each edge repr=
+esents one Oceanus Folk work drawing on another genre's work. Fixed view: s=
+ource genre =3D Oceanus Folk; target genre =3D Indie Folk, Synthwave, Dream=
+ Pop, Doom Metal, Psychedelic Rock; edge type =3D CoverOf, DirectlySamples,=
+ InStyleOf, InterpolatesFrom, LyricalReferenceTo.</p></div>
+</article>
+</div></section>
+<section class=3D"story">
+<h2>Selkie's Hollow, The Brine Choir, and Arlo Sterling are the three predi=
+cted next Oceanus Folk stars</h2>
+<p class=3D"intro">A rising star profile emerges from comparing Sailor Shif=
+t's 47 contribution rows to the emerging artists' concentrated recent activ=
+ity. Sailor Shift's influence reach of eight artists came after notoriety i=
+n 2030, six years into her career. The three candidates show the early-stag=
+e pattern: recent focal-genre output with small networks and no influence r=
+each yet.</p>
+<div class=3D"panels two">
+<article class=3D"card">
+<h3>Sailor Shift recorded 47 contribution rows; emerging artists recorded 5=
+ and 8</h3>
+<p class=3D"caption">Sailor Shift has 47 contribution rows. Selkie's Hollow=
+ has 5. The Brine Choir has 8. The established star's output is six to nine=
+ times the emerging artists' totals.</p>
+<div class=3D"chart" id=3D"panel-7"><svg viewBox=3D"0 0 553 300" role=3D"im=
+g" aria-label=3D"Sailor Shift recorded 47 contribution rows; emerging artis=
+ts recorded 5 and 8 =E2=80=94 bar of records by source name"><line x1=3D"48=
+" y1=3D"264" x2=3D"533" y2=3D"264" stroke=3D"#e7e3da" stroke-width=3D"1" sh=
+ape-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"268.2" fill=3D"#6b7=
+280" font-size=3D"12" text-anchor=3D"end">0</text><line x1=3D"48" y1=3D"186=
+" x2=3D"533" y2=3D"186" stroke=3D"#e7e3da" stroke-width=3D"1" shape-renderi=
+ng=3D"crispEdges"></line><text x=3D"40" y=3D"190.2" fill=3D"#6b7280" font-s=
+ize=3D"12" text-anchor=3D"end">20</text><line x1=3D"48" y1=3D"108" x2=3D"53=
+3" y2=3D"108" stroke=3D"#e7e3da" stroke-width=3D"1" shape-rendering=3D"cris=
+pEdges"></line><text x=3D"40" y=3D"112.2" fill=3D"#6b7280" font-size=3D"12"=
+ text-anchor=3D"end">40</text><line x1=3D"48" y1=3D"30" x2=3D"533" y2=3D"30=
+" stroke=3D"#e7e3da" stroke-width=3D"1" shape-rendering=3D"crispEdges"></li=
+ne><text x=3D"40" y=3D"34.2" fill=3D"#6b7280" font-size=3D"12" text-anchor=
+=3D"end">60</text><line x1=3D"48" y1=3D"264" x2=3D"533" y2=3D"264" stroke=
+=3D"#b9b2a4" stroke-width=3D"1"></line><text x=3D"48" y=3D"18" fill=3D"#6b7=
+280" font-size=3D"11.5" text-anchor=3D"start" letter-spacing=3D"0.06em">REC=
+ORDS</text><text x=3D"128.83333333333331" y=3D"285" fill=3D"#6b7280" font-s=
+ize=3D"12" text-anchor=3D"middle">Sailor Shift</text><text x=3D"290.5" y=3D=
+"285" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">The Brine Ch=
+oir</text><text x=3D"452.16666666666663" y=3D"285" fill=3D"#6b7280" font-si=
+ze=3D"12" text-anchor=3D"middle">Selkie's Hollow</text><path d=3D"M100.8333=
+3333333333 264V83.69999999999999a3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V264Z" fill=
+=3D"#b3412c"></path><path d=3D"M262.5 264V235.8a3 3 0 0 1 3 -3h50a3 3 0 0 1=
+ 3 3V264Z" fill=3D"#9aa3ae"></path><path d=3D"M424.16666666666663 264V247.5=
+a3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V264Z" fill=3D"#9aa3ae"></path><text x=3D"1=
+28.83333333333331" y=3D"74.69999999999999" fill=3D"#b3412c" font-size=3D"12=
+" font-weight=3D"600" text-anchor=3D"middle" data-bar-value-label=3D"true" =
+paint-order=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linej=
+oin=3D"round">47</text><text x=3D"290.5" y=3D"226.8" fill=3D"#6b7280" font-=
+size=3D"12" text-anchor=3D"middle" data-bar-value-label=3D"true" paint-orde=
+r=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"rou=
+nd">8</text><text x=3D"452.16666666666663" y=3D"238.5" fill=3D"#6b7280" fon=
+t-size=3D"12" text-anchor=3D"middle" data-bar-value-label=3D"true" paint-or=
+der=3D"stroke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"r=
+ound">5</text></svg><p class=3D"readout">Highest source name: Sailor Shift =
+(47 records) =C2=B7 lowest: Selkie's Hollow (5) =C2=B7 total across the vie=
+w: 60 =C2=B7 3 source name values shown.</p><details class=3D"data-table" o=
+pen=3D""><summary>The numbers behind this chart =C2=B7 3 rows</summary><div=
+><div class=3D"table-scroll"><table><thead><tr><th>source name</th><th clas=
+s=3D"num">records</th></tr></thead><tbody><tr><td>Sailor Shift</td><td clas=
+s=3D"num">47</td></tr><tr><td>The Brine Choir</td><td class=3D"num">8</td><=
+/tr><tr><td>Selkie's Hollow</td><td class=3D"num">5</td></tr></tbody></tabl=
+e></div></div></details><p class=3D"note">Scoped to three comparison artist=
+s and contribution-type edges. Each bar counts one artist's contribution ro=
+ws across all works. Fixed view: source name =3D Sailor Shift, Selkie's Hol=
+low, The Brine Choir; edge type =3D ComposerOf, LyricistOf, PerformerOf, Pr=
+oducerOf.</p></div>
+</article>
+<article class=3D"card">
+<h3>Selkie's Hollow led recent Oceanus Folk activity with 5 contribution ro=
+ws from 2036 to 2040</h3>
+<p class=3D"caption">The three predicted next stars are Selkie's Hollow wit=
+h 5 recent focal-genre contribution rows, The Brine Choir with 2, and Arlo =
+Sterling with 1. Recent genre activity is the selection rule.</p>
+<div class=3D"chart" id=3D"panel-8"><svg viewBox=3D"0 0 553 300" role=3D"im=
+g" aria-label=3D"Selkie's Hollow led recent Oceanus Folk activity with 5 co=
+ntribution rows from 2036 to 2040 =E2=80=94 bar of records by source name">=
+<line x1=3D"48" y1=3D"264" x2=3D"533" y2=3D"264" stroke=3D"#e7e3da" stroke-=
+width=3D"1" shape-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"268.2=
+" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"end">0</text><line x1=3D=
+"48" y1=3D"186" x2=3D"533" y2=3D"186" stroke=3D"#e7e3da" stroke-width=3D"1"=
+ shape-rendering=3D"crispEdges"></line><text x=3D"40" y=3D"190.2" fill=3D"#=
+6b7280" font-size=3D"12" text-anchor=3D"end">2</text><line x1=3D"48" y1=3D"=
+108" x2=3D"533" y2=3D"108" stroke=3D"#e7e3da" stroke-width=3D"1" shape-rend=
+ering=3D"crispEdges"></line><text x=3D"40" y=3D"112.2" fill=3D"#6b7280" fon=
+t-size=3D"12" text-anchor=3D"end">4</text><line x1=3D"48" y1=3D"30" x2=3D"5=
+33" y2=3D"30" stroke=3D"#e7e3da" stroke-width=3D"1" shape-rendering=3D"cris=
+pEdges"></line><text x=3D"40" y=3D"34.2" fill=3D"#6b7280" font-size=3D"12" =
+text-anchor=3D"end">6</text><line x1=3D"48" y1=3D"264" x2=3D"533" y2=3D"264=
+" stroke=3D"#b9b2a4" stroke-width=3D"1"></line><text x=3D"48" y=3D"18" fill=
+=3D"#6b7280" font-size=3D"11.5" text-anchor=3D"start" letter-spacing=3D"0.0=
+6em">RECORDS</text><text x=3D"128.83333333333331" y=3D"285" fill=3D"#6b7280=
+" font-size=3D"12" text-anchor=3D"middle">Selkie's Holl=E2=80=A6</text><tex=
+t x=3D"290.5" y=3D"285" fill=3D"#6b7280" font-size=3D"12" text-anchor=3D"mi=
+ddle">The Brine Choir</text><text x=3D"452.16666666666663" y=3D"285" fill=
+=3D"#6b7280" font-size=3D"12" text-anchor=3D"middle">Arlo Sterling</text><p=
+ath d=3D"M100.83333333333333 264V72a3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V264Z" f=
+ill=3D"#b3412c"></path><path d=3D"M262.5 264V189a3 3 0 0 1 3 -3h50a3 3 0 0 =
+1 3 3V264Z" fill=3D"#9aa3ae"></path><path d=3D"M424.16666666666663 264V228a=
+3 3 0 0 1 3 -3h50a3 3 0 0 1 3 3V264Z" fill=3D"#9aa3ae"></path><text x=3D"12=
+8.83333333333331" y=3D"63" fill=3D"#b3412c" font-size=3D"12" font-weight=3D=
+"600" text-anchor=3D"middle" data-bar-value-label=3D"true" paint-order=3D"s=
+troke" stroke=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">5<=
+/text><text x=3D"290.5" y=3D"180" fill=3D"#6b7280" font-size=3D"12" text-an=
+chor=3D"middle" data-bar-value-label=3D"true" paint-order=3D"stroke" stroke=
+=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">2</text><text x=
+=3D"452.16666666666663" y=3D"219" fill=3D"#6b7280" font-size=3D"12" text-an=
+chor=3D"middle" data-bar-value-label=3D"true" paint-order=3D"stroke" stroke=
+=3D"#fbfaf7" stroke-width=3D"3.5" stroke-linejoin=3D"round">1</text></svg><=
+p class=3D"readout">Highest source name: Selkie's Hollow (5 records) =C2=B7=
+ lowest: Arlo Sterling (1) =C2=B7 total across the view: 8 =C2=B7 3 source =
+name values shown.</p><details class=3D"data-table" open=3D""><summary>The =
+numbers behind this chart =C2=B7 3 rows</summary><div><div class=3D"table-s=
+croll"><table><thead><tr><th>source name</th><th class=3D"num">records</th>=
+</tr></thead><tbody><tr><td>Selkie's Hollow</td><td class=3D"num">5</td></t=
+r><tr><td>The Brine Choir</td><td class=3D"num">2</td></tr><tr><td>Arlo Ste=
+rling</td><td class=3D"num">1</td></tr></tbody></table></div></div></detail=
+s><p class=3D"note">Scoped to three candidates, Oceanus Folk as target genr=
+e, 2036=E2=80=932040 releases, and contribution-type edges. Each bar counts=
+ recent contribution rows to focal-genre works. Fixed view: source name =3D=
+ Selkie's Hollow, The Brine Choir, Arlo Sterling; target genre =3D Oceanus =
+Folk; target release date =3D 2036, 2037, 2038, 2039, 2040; edge type =3D C=
+omposerOf, LyricistOf, PerformerOf, ProducerOf.</p></div>
+</article>
+</div></section>
+</div>
+<footer><div class=3D"wrap">
+<h2>What this means</h2>
+<div class=3D"cols">
+<p class=3D"takeaway">Sailor Shift's network spans eight artists in two hop=
+s, built over years from four upstream sources. Her career pattern=E2=80=94=
+early collaboration, notoriety six years in, then influence reach=E2=80=94d=
+efines the rising star profile. Oceanus Folk burst into prominence in 2029 =
+with 56 influence edges, drawing heavily from Indie Folk. Three emerging ar=
+tists show the early-stage signal: Selkie's Hollow, The Brine Choir, and Ar=
+lo Sterling recorded 5, 2, and 1 recent focal-genre contributions respectiv=
+ely, with small collaborator networks and no influence reach yet. Watch the=
+se three for chart debuts in the next two years=E2=80=94a notoriety date wo=
+uld confirm the pattern. The strongest exception is that influence reach is=
+ zero for all emerging candidates, so reach is a lagging indicator, not a l=
+eading one: it confirms stardom after the fact rather than predicting it. T=
+he rising star test is recent focal-genre output volume: when an artist's c=
+ontribution rows in Oceanus Folk jump above five in a concentrated window, =
+and a chart debut follows within two years, the pattern holds.</p>
+<div class=3D"stat-rail">
+<div class=3D"footer-stat"><div class=3D"value">37,857</div><div class=3D"l=
+abel">edges in the knowledge graph</div></div>
+<div class=3D"footer-stat"><div class=3D"value">8</div><div class=3D"label"=
+>artists in Sailor Shift's two-hop reach</div></div>
+<div class=3D"footer-stat"><div class=3D"value">56</div><div class=3D"label=
+">Oceanus Folk influence edges, 2029 peak</div></div>
+</div>
+</div>
+<div class=3D"answers"><h2>What the task asked</h2><dl>
+<div><dt>Who has Sailor Shift been most influenced by over time?</dt><dd>Dr=
+owned Harbor, Ivy Echos, The Fiddle &amp; The Fjord, and The Saltwater Weav=
+ers are the four artists who influenced Sailor Shift, though the artist-lev=
+el links carry no dates. Her work-level influence intake peaked in 2038 wit=
+h six edges, spanning 22 dated edges from 2024 to 2038.</dd></div>
+<div><dt>Who has Sailor Shift collaborated with and directly or indirectly =
+influenced?</dt><dd>Sailor Shift collaborated with eight artists, led by Ma=
+ya Jensen with four contribution rows on shared works. She directly influen=
+ced seven artists=E2=80=94Cassette Future, Cassian Storm, Claire Holmes, Co=
+pper Canyon Ghosts, Silver Veil, The Hollow Monarchs, and The Phantom Opera=
+tors=E2=80=94and indirectly influenced Julia Carter, two hops away.</dd></d=
+iv>
+<div><dt>How has Sailor Shift influenced collaborators of the broader Ocean=
+us Folk community?</dt><dd>Sailor Shift's eight collaborators span the Ocea=
+nus Folk community, with Maya Jensen recording four contribution rows on sh=
+ared works and seven others recording three each. Her most influential coll=
+aborator, Ivy Echos, also directly influenced Sailor Shift herself, creatin=
+g a reciprocal creative relationship.</dd></div>
+<div><dt>Was Oceanus Folk influence intermittent, or did it have a gradual =
+rise?</dt><dd>Oceanus Folk influence was intermittent with a burst pattern,=
+ not a gradual rise. The dated influence edges peaked sharply in 2029 with =
+56 edges in that single year.</dd></div>
+<div><dt>What genres and top artists have been most influenced by Oceanus F=
+olk?</dt><dd>This panel shows what influenced Oceanus Folk, not what it inf=
+luenced. The top influenced artists by Oceanus Folk are Xia Cui with seven =
+contribution rows on influenced works, Xiuying Li and Crimson Theorem with =
+five each, and Cosmic Drift and Lei Shen with five and four. The genres mos=
+t influenced by Oceanus Folk are not directly shown, but the burst in 2029 =
+suggests wide cross-genre impact.</dd></div>
+<div><dt>How has Oceanus Folk changed with the rise of Sailor Shift? From w=
+hich genres does it draw most of its contemporary inspiration?</dt><dd>Ocea=
+nus Folk draws its contemporary inspiration from five genres: Indie Folk wi=
+th 100 influence edges, Synthwave with 19, Dream Pop with 15, Doom Metal wi=
+th 14, and Psychedelic Rock with 12. The genre's peak in 2029 coincides wit=
+h Sailor Shift's rising career, which began in 2024 and reached notoriety i=
+n 2030.</dd></div>
+<div><dt>Visualize the careers of three artists and compare their rise in p=
+opularity and influence.</dt><dd>Sailor Shift's 47 contribution rows span y=
+ears (2024=E2=80=932038), notoriety achieved in 2030, and eight artists in =
+two-hop influence reach. Selkie's Hollow has five contribution rows concent=
+rated in recent years, and zero influence reach. The Brine Choir has eight =
+contribution rows from 2034 to 2038, and zero influence reach. Influence fo=
+llows stardom rather than predicting it.</dd></div>
+<div><dt>Give three predictions of who the next Oceanus Folk stars will be =
+over the next five years.</dt><dd>The three predicted next Oceanus Folk sta=
+rs are Selkie's Hollow with five recent focal-genre contribution rows (2036=
+=E2=80=932040), The Brine Choir with two, and Arlo Sterling with one. The s=
+election rule is recent genre activity: artists with concentrated output in=
+ Oceanus Folk during 2036=E2=80=932040 match the early-stage pattern before=
+ notoriety and influence reach develop.</dd></div>
+</dl></div>
+<p class=3D"scope">Source: MC1_graph.json knowledge graph with 37,857 edges=
+. Time frame: 1975=E2=80=932040, though most activity concentrates after 20=
+24. Influence reach and collaborator counts are graph-derived metrics compu=
+ted at the node level. Artist-level influence edges carry no dates; tempora=
+l analysis relies on work-level edges. Notoriety data is sparse for emergin=
+g artists. The data ends in 2040, so 'next five years' predictions are back=
+ward-looking within the dataset's range. Caveats: Artist-level influence ed=
+ges (who influenced whom) have no dates, so temporal influence analysis mus=
+t use work-level edges instead The data ends in 2040, making predictions fo=
+r the 'next five years' actually backward-looking rather than forward-proje=
+cting Notoriety data is sparse for emerging artists, limiting the ability t=
+o identify exact breakthrough timing for newer performers Caveats: Artist-l=
+evel influence edges (who influenced whom) have no dates, so temporal influ=
+ence analysis must use work-level edges instead The data ends in 2040, maki=
+ng predictions for the 'next five years' actually backward-looking rather t=
+han forward-projecting Notoriety data is sparse for emerging artists, limit=
+ing the ability to identify exact breakthrough timing for newer performers =
+Caveats: Artist-level influence edges (who influenced whom) have no dates, =
+so temporal influence analysis must use work-level edges instead The data e=
+nds in 2040, making predictions for the 'next five years' actually backward=
+-looking rather than forward-projecting Notoriety data is sparse for emergi=
+ng artists, limiting the ability to identify exact breakthrough timing for =
+newer performers Caveats: Artist-level influence edges (who influenced whom=
+) have no dates, so temporal influence analysis must use work-level edges i=
+nstead The data ends in 2040, making predictions for the 'next five years' =
+actually backward-looking rather than forward-projecting Notoriety data is =
+sparse for emerging artists, limiting the ability to identify exact breakth=
+rough timing for newer performers</p>
+</div></footer>
+<div id=3D"tip" role=3D"status"></div>
+
+
+
+
+</body><z135e535a-acfb-4d10-95ba-26209b4a6789 tabindex=3D"1" role=3D"region=
+"><template shadowmode=3D"closed" shadowdelegatesfocus=3D""><div id=3D"f169=
+6bc4-e27f-4302-9710-99af140abf8f" style=3D"z-index: 2147483647; position: f=
+ixed; inset: 0px; background-color: rgba(0, 20, 21, 0.5); display: none;"><=
+/div><div id=3D"640fdae5-9920-4276-95f4-b5e9f5c2a7ef" style=3D"z-index: 214=
+7483647; position: fixed; top: 0px; right: 0px; left: 0px;"></div></templat=
+e></z135e535a-acfb-4d10-95ba-26209b4a6789></html>
+------MultipartBoundary--qtfvmfQNlx7dztMROuGzNVAcqVFwL2KL4xb5JExM0a----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-6ed42b93-5f75-4be7-b334-0214c4ceff9e@mhtml.blink
+
+@charset "utf-8";
+
+:root { color-scheme: light; --paper: #fbfaf7; --ink: #15181d; --ink-2: #3d=
+444f; --muted: #6b7280; --rule: #e3dfd5; --rule-2: #c9c3b5; --accent: #b341=
+2c; --neutral: #9aa3ae; --serif: ui-serif, Georgia, 'Times New Roman', seri=
+f; --serif-num: ui-serif, 'Times New Roman', Georgia, serif; --sans: -apple=
+-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, s=
+ans-serif; }
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; padding: 0px; background: var(--paper); color: var(--in=
+k); font: 16px/1.6 var(--sans); overflow-x: hidden; }
+
+.wrap { max-width: 1180px; margin: 0px auto; padding: 0px 20px; }
+
+header { padding: 12px 0px 2px; }
+
+h1 { font-family: var(--serif); font-weight: 700; font-size: clamp(32px, 5v=
+w, 52px); line-height: 1.05; letter-spacing: -0.02em; margin: 0px 0px 8px; =
+max-width: 20ch; text-wrap: balance; }
+
+.standfirst { font-size: clamp(17px, 1.5vw, 20px); line-height: 1.5; color:=
+ var(--ink-2); max-width: 58ch; margin: 0px 0px 2px; }
+
+svg text { font-variant-numeric: tabular-nums; }
+
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px=
+, 1fr)); gap: 1px; background: var(--rule); border-top: 2px solid var(--ink=
+); border-bottom: 1px solid var(--rule); margin: 8px 0px 12px; }
+
+.kpi { background: var(--paper); border: 0px; border-radius: 0px; padding: =
+12px 16px; min-width: 0px; overflow: hidden; }
+
+.kpi .value { font-family: var(--serif-num); font-size: 30px; font-weight: =
+700; line-height: 1.05; letter-spacing: -0.01em; font-variant-numeric: lini=
+ng-nums tabular-nums; overflow-wrap: anywhere; text-wrap: balance; }
+
+.kpi .label { font-size: 11.5px; text-transform: uppercase; letter-spacing:=
+ 0.07em; color: var(--muted); margin-top: 8px; overflow-wrap: anywhere; }
+
+#controls { display: flex; flex-wrap: wrap; gap: 10px 26px; align-items: fl=
+ex-start; background: var(--paper); border-right: 0px; border-left: 0px; bo=
+rder-image: none; border-top: 1px solid var(--rule); border-bottom: 1px sol=
+id var(--rule); border-radius: 0px; padding: 10px 0px; margin: 0px 0px 8px;=
+ position: sticky; top: 0px; z-index: 20; }
+
+.control-group { display: flex; flex-direction: column; gap: 5px; flex: 1 1=
+ 240px; min-width: 0px; }
+
+.strip { position: relative; min-width: 0px; }
+
+.strip::after { content: ""; position: absolute; top: 0px; right: 0px; bott=
+om: 4px; width: 40px; pointer-events: none; background: linear-gradient(to =
+right, rgba(251,250,247,0), var(--paper) 82%); }
+
+.control-label { font-size: 11px; line-height: 1.4; text-transform: upperca=
+se; letter-spacing: 0.08em; color: var(--muted); }
+
+.range-row { display: flex; align-items: center; gap: 7px; }
+
+.range-dash { color: var(--muted); font-size: 13px; }
+
+#controls select { appearance: none; background: var(--paper)
+  url("data:image/svg+xml;utf8,<svg xmlns=3D'http://www.w3.org/2000/svg' wi=
+dth=3D'10' height=3D'6'><path d=3D'M1 1l4 4 4-4' fill=3D'none' stroke=3D'%2=
+36b7280' stroke-width=3D'1.5'/></svg>")
+  no-repeat right 9px center; color: var(--ink); border: 1px solid var(--ru=
+le-2); border-radius: 6px; height: 30px; padding: 0px 26px 0px 10px; font-s=
+ize: 13.5px; font-family: inherit; }
+
+.reset-group { flex: 0 0 auto; margin-left: auto; }
+
+.chips { display: flex; flex-wrap: nowrap; gap: 7px; overflow-x: auto; padd=
+ing-bottom: 4px; scrollbar-width: thin; background-image: ; background-posi=
+tion-x: ; background-position-y: ; background-size: ; background-repeat: ; =
+background-origin: ; background-clip: ; background-color: ; background-atta=
+chment: local, local, scroll, scroll; }
+
+.chips .chip { flex: 0 0 auto; }
+
+.chip { display: inline-flex; align-items: center; gap: 7px; cursor: pointe=
+r; font-family: inherit; background: transparent; border: 1px solid var(--r=
+ule-2); color: var(--ink-2); border-radius: 999px; height: 30px; padding: 0=
+px 12px; font-size: 12.5px; }
+
+.chip[aria-pressed=3D"true"] { background: var(--ink); border-color: var(--=
+ink); color: var(--paper); }
+
+.chip[aria-pressed=3D"false"] { opacity: 1; }
+
+.chip[aria-pressed=3D"false"] .swatch { opacity: 0.3; }
+
+.chip:hover { border-color: var(--ink); }
+
+.swatch { width: 11px; height: 11px; border-radius: 3px; display: inline-bl=
+ock; }
+
+.reset { cursor: pointer; font-family: inherit; background: transparent; bo=
+rder: 0px; color: var(--accent); text-decoration: underline; text-underline=
+-offset: 3px; height: 30px; padding: 0px; font-size: 13px; }
+
+.reset:hover { text-decoration-thickness: 2px; }
+
+#filter-summary { font-size: 12.5px; color: var(--muted); margin: 8px 0px 4=
+0px; }
+
+.filter-guidance { font-size: 12.5px; color: var(--muted); max-width: 88ch;=
+ margin: 8px 0px 0px; }
+
+.readout { background: none; border-left: 2px solid var(--rule-2); border-r=
+adius: 0px; padding: 2px 0px 2px 14px; margin: 14px 0px 0px; font-size: 13.=
+5px; color: var(--ink-2); max-width: 72ch; }
+
+#tip { position: fixed; display: none; pointer-events: none; z-index: 50; b=
+ackground: var(--ink); color: var(--paper); border: 0px; border-radius: 4px=
+; padding: 6px 10px; font-size: 12.5px; max-width: 300px; }
+
+:where(button, select, summary, a):focus-visible { outline: 2px solid var(-=
+-accent); outline-offset: 2px; }
+
+section.story { margin: 0px 0px 56px; }
+
+section.story + section.story { border-top: 1px solid var(--rule); padding-=
+top: 40px; }
+
+section.story > h2 { font-family: var(--serif); font-weight: 700; font-size=
+: clamp(23px, 2.6vw, 32px); line-height: 1.15; letter-spacing: -0.015em; ma=
+rgin: 0px 0px 10px; max-width: 26ch; text-wrap: balance; }
+
+section.story.lede { border-top: 0px; padding-top: 0px; }
+
+section.story.lede > h2 { font-size: clamp(26px, 3.2vw, 38px); margin-botto=
+m: 6px; }
+
+section.story > .intro { color: var(--ink-2); font-size: 17px; max-width: 6=
+2ch; margin: 0px 0px 22px; }
+
+section.story.lede > .intro { margin-bottom: 10px; }
+
+.panels { display: grid; gap: 26px; align-items: start; }
+
+.panels.two { grid-template-columns: repeat(auto-fit, minmax(430px, 1fr)); =
+gap: 34px; align-items: start; }
+
+@media (min-width: 900px) {
+  .panels.two.wide-left { grid-template-columns: 1.45fr 1fr; }
+  .panels.two.wide-right { grid-template-columns: 1fr 1.45fr; }
+  .panels.two { grid-template-rows: auto auto 1fr auto; row-gap: 0px; }
+  .panels.two > .card { display: grid; grid-template-rows: subgrid; grid-ro=
+w: span 4; align-content: start; }
+  .panels.two > .card > * { min-width: 0px; }
+}
+
+.panels > .card { background: none; border: 0px; border-radius: 0px; paddin=
+g: 0px; min-width: 0px; overflow-wrap: anywhere; }
+
+.panels.two > .card { border-top: 2px solid var(--ink); padding-top: 10px; =
+}
+
+.panels.two > .card:last-child:nth-child(2n+1) { grid-column: 1 / -1; }
+
+.card h3 { font-family: var(--serif); font-weight: 700; font-size: 19px; le=
+tter-spacing: -0.01em; margin: 0px 0px 4px; text-wrap: balance; }
+
+.card .caption { color: var(--ink-2); font-size: 14.5px; line-height: 1.55;=
+ max-width: 62ch; margin: 0px 0px 10px; }
+
+.card .note { color: var(--muted); font-size: 12.5px; border-top: 1px solid=
+ var(--rule); padding-top: 10px; margin: 14px 0px 0px; max-width: 72ch; }
+
+.chart svg { width: 100%; height: auto; display: block; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 8px 0px 0p=
+x; }
+
+.legend .chip { background: none; border: 0px; border-radius: 0px; padding:=
+ 2px 0px; font-size: 12px; color: var(--ink-2); }
+
+.legend .chip[aria-pressed=3D"true"] { background: none; border: 0px; color=
+: var(--ink-2); }
+
+.legend .chip[aria-pressed=3D"false"] { opacity: 0.45; text-decoration: lin=
+e-through; }
+
+.legend .swatch { width: 10px; height: 10px; border-radius: 2px; }
+
+.data-table { margin-top: 16px; border-top: 1px solid var(--rule); padding-=
+top: 8px; }
+
+.data-table summary { cursor: pointer; font-size: 11px; text-transform: upp=
+ercase; letter-spacing: 0.08em; color: var(--muted); }
+
+.table-scroll { overflow: auto; max-height: 340px; margin-top: 8px; backgro=
+und-image: ; background-position-x: ; background-position-y: ; background-s=
+ize: ; background-repeat: ; background-origin: ; background-clip: ; backgro=
+und-color: ; background-attachment: local, local, local, local, scroll, scr=
+oll, scroll, scroll; }
+
+table { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+
+.split-tables { display: grid; grid-template-columns: 1fr 1fr; gap: 0px 32p=
+x; align-items: start; }
+
+th, td { text-align: left; padding: 5px 12px 5px 0px; border-bottom: 1px so=
+lid var(--rule); white-space: nowrap; }
+
+th { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-s=
+pacing: 0.06em; color: var(--muted); background: var(--paper); position: st=
+icky; top: 0px; }
+
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+.rank-table td:first-child { white-space: normal; min-width: 220px; }
+
+footer { background: var(--ink); color: var(--paper); border: 0px; margin-t=
+op: 40px; padding: 56px 0px 64px; }
+
+footer h2 { font-family: var(--serif); font-size: clamp(24px, 3vw, 36px); m=
+argin: 0px 0px 12px; max-width: 22ch; }
+
+footer p { color: rgb(216, 212, 201); font-size: 18px; max-width: 62ch; }
+
+footer .cols { display: grid; grid-template-columns: minmax(0px, 1fr); gap:=
+ 24px 56px; align-items: start; }
+
+@media (min-width: 900px) {
+  footer .cols { grid-template-columns: minmax(0px, 1.6fr) minmax(0px, 1fr)=
+; }
+}
+
+.stat-rail { display: grid; gap: 22px; align-content: start; }
+
+.footer-stat { border-top: 1px solid rgb(74, 79, 86); padding-top: 12px; }
+
+.stat-rail .footer-stat:first-child { border-top: 2px solid rgb(216, 212, 2=
+01); }
+
+.footer-stat .value { font-family: var(--serif-num); font-size: clamp(30px,=
+ 3vw, 44px); font-weight: 700; line-height: 1.05; color: var(--paper); font=
+-variant-numeric: lining-nums tabular-nums; overflow-wrap: anywhere; }
+
+.footer-stat .label { font-size: 12px; text-transform: uppercase; letter-sp=
+acing: 0.08em; color: rgb(154, 149, 138); margin-top: 8px; }
+
+.answers { margin-top: 40px; border-top: 1px solid rgb(74, 79, 86); padding=
+-top: 24px; }
+
+.answers h2 { font-family: inherit; font-size: 14px; text-transform: upperc=
+ase; letter-spacing: 0.08em; color: rgb(154, 149, 138); max-width: none; ma=
+rgin: 0px 0px 18px; }
+
+.answers dl { margin: 0px; display: grid; gap: 18px; }
+
+@media (min-width: 900px) {
+  .answers dl { grid-template-columns: 1fr 1fr; gap: 22px 56px; }
+}
+
+.answers dt { font-family: var(--serif); font-size: 17px; color: var(--pape=
+r); margin: 0px 0px 6px; }
+
+.answers dd { margin: 0px; color: rgb(216, 212, 201); font-size: 15px; line=
+-height: 1.5; max-width: 58ch; }
+
+footer .scope { max-width: none; }
+
+footer .scope, .scope { color: rgb(154, 149, 138); font-size: 13px; margin-=
+top: 24px; border-top: 1px solid rgb(46, 50, 56); padding-top: 16px; }
+
+@media (max-width: 720px) {
+  .panels.two { grid-template-columns: 1fr; }
+  #controls { position: static; }
+  .kpis { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+  section.story { margin-bottom: 44px; }
+  h1 { font-size: clamp(28px, 7vw, 34px); }
+}
+------MultipartBoundary--qtfvmfQNlx7dztMROuGzNVAcqVFwL2KL4xb5JExM0a------
