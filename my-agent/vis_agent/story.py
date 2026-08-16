@@ -175,6 +175,7 @@ def _validate_llm_plans(response: Any, fact_map: dict[str, Fact]) -> list[StoryP
         if headline not in valid_ids:
             continue
         subtitle = [str(item) for item in raw.get("subtitle_fact_ids", []) if str(item) in valid_ids][:2]
+        headline, subtitle = _promote_finding(headline, subtitle, raw, fact_map)
         sections: list[StorySection] = []
         for section_raw in raw.get("sections", [])[:5]:
             if not isinstance(section_raw, dict):
@@ -209,6 +210,43 @@ def _validate_llm_plans(response: Any, fact_map: dict[str, Fact]) -> list[StoryP
             )
         )
     return output
+
+
+def _promote_finding(
+    headline: str,
+    subtitle: list[str],
+    raw: dict[str, Any],
+    fact_map: dict[str, Fact],
+) -> tuple[str, list[str]]:
+    """Keep a row count from becoming the headline of an LLM-authored plan.
+
+    The deterministic plans already skip scale and quality facts when picking a
+    headline; models often lead with "N records across M fields" instead. The
+    plan's ordering is still worth keeping, so swap in the first real finding it
+    cites and demote the scale fact to the subtitle, where it belongs.
+    """
+    if fact_map[headline].kind not in {"scale", "quality"}:
+        return headline, subtitle
+    cited = list(subtitle)
+    cited.extend(
+        str(fact_id)
+        for section in raw.get("sections", [])
+        if isinstance(section, dict)
+        for fact_id in section.get("fact_ids", [])
+    )
+    cited.extend(str(fact_id) for fact_id in raw.get("payoff_fact_ids", []))
+    finding = next(
+        (
+            fact_id
+            for fact_id in dict.fromkeys(cited)
+            if fact_id in fact_map and fact_map[fact_id].kind not in {"scale", "quality"}
+        ),
+        "",
+    )
+    if not finding:
+        return headline, subtitle
+    demoted = [headline] + [fact_id for fact_id in subtitle if fact_id != finding]
+    return finding, demoted[:2]
 
 
 def _coerce_plan_list(response: Any) -> list[Any]:

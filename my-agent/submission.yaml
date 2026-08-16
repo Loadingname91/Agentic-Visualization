@@ -1,5 +1,5 @@
 name: agentic-vis-generalist
-version: 2.0.1
+version: 2.0.2
 runtime:
   language: python
   python: ">=3.11"

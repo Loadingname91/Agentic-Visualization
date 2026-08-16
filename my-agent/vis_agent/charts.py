@@ -11,7 +11,19 @@ from .models import AnalysisResult, ChartSpec, Fact, KnowledgePack, StoryPlan
 from .utils import format_number, humanize_field, json_safe, safe_float
 
 
-PALETTE = ["#0072B2", "#E69F00", "#009E73", "#D55E00", "#CC79A7", "#56B4E9", "#F0E442", "#000000"]
+# Colorblind-safe Okabe–Ito core, ordered for narrative charts (trend → rank → alert).
+PALETTE = ["#0072B2", "#E69F00", "#009E73", "#D55E00", "#CC79A7", "#56B4E9", "#F0E442", "#332288"]
+BAR_SEQUENTIAL = ["#08306B", "#08519C", "#2171B5", "#4292C6", "#6BAED6", "#9ECAE1", "#C6DBEF", "#DEEBF7"]
+FILL_RGBA = [
+    "rgba(0,114,178,0.16)",
+    "rgba(230,159,0,0.16)",
+    "rgba(0,158,115,0.16)",
+    "rgba(213,94,0,0.16)",
+    "rgba(204,121,167,0.16)",
+    "rgba(86,180,233,0.16)",
+    "rgba(240,228,66,0.18)",
+    "rgba(51,34,136,0.16)",
+]
 
 
 def build_chart_specs(
@@ -94,6 +106,7 @@ def _trend_chart(result: AnalysisResult, title: str, subtitle: str, fact_ids: li
         group_rows = sorted(group_rows, key=lambda row: str(row["period"]))
         x = [row["period"] for row in group_rows]
         y = [row["value"] for row in group_rows]
+        color = PALETTE[index % len(PALETTE)]
         show_text = len(group_rows) <= 16 and len(grouped) <= 3
         figure.add_trace(
             go.Scatter(
@@ -101,10 +114,17 @@ def _trend_chart(result: AnalysisResult, title: str, subtitle: str, fact_ids: li
                 y=y,
                 mode="lines+markers+text" if show_text else "lines+markers",
                 name=group,
-                line={"width": 3, "color": PALETTE[index % len(PALETTE)]},
-                marker={"size": 7},
+                line={"width": 3.2, "color": color, "shape": "spline", "smoothing": 0.55},
+                marker={
+                    "size": 8,
+                    "color": color,
+                    "line": {"width": 1.5, "color": "#ffffff"},
+                },
+                fill="tozeroy" if len(grouped) == 1 else None,
+                fillcolor=FILL_RGBA[index % len(FILL_RGBA)] if len(grouped) == 1 else None,
                 text=[format_number(value) for value in y] if show_text else None,
                 textposition="top center",
+                textfont={"size": 11, "color": "#1f2933"},
                 hovertemplate=("%{x}<br>" + (f"{group}<br>" if group != "Overall" else "") + "%{y:,.3~g}<extra></extra>"),
             )
         )
@@ -146,9 +166,10 @@ def _change_chart(result: AnalysisResult, title: str, subtitle: str, fact_ids: l
             x=values,
             y=labels,
             orientation="h",
-            marker={"color": colors},
+            marker={"color": colors, "line": {"width": 0}, "cornerradius": 4},
             text=[format_number(value) for value in values],
             textposition="outside",
+            textfont={"size": 11, "color": "#1f2933"},
             cliponaxis=False,
             hovertemplate="%{y}<br>Change: %{x:,.3~g}<extra></extra>",
         )
@@ -176,14 +197,17 @@ def _change_chart(result: AnalysisResult, title: str, subtitle: str, fact_ids: l
 def _rank_chart(result: AnalysisResult, title: str, subtitle: str, fact_ids: list[str], question_ids: list[str]) -> ChartSpec:
     rows = result.rows[:15]
     display = list(reversed(rows))
+    n = max(len(display), 1)
+    colors = [BAR_SEQUENTIAL[min(len(BAR_SEQUENTIAL) - 1, int((n - 1 - i) * (len(BAR_SEQUENTIAL) - 1) / max(n - 1, 1)))] for i in range(n)]
     figure = go.Figure(
         go.Bar(
             x=[row["value"] for row in display],
             y=[row["category"] for row in display],
             orientation="h",
-            marker={"color": PALETTE[0]},
+            marker={"color": colors, "line": {"width": 0}, "cornerradius": 4},
             text=[format_number(row["value"]) for row in display],
             textposition="outside",
+            textfont={"size": 11, "color": "#1f2933"},
             cliponaxis=False,
             customdata=[[row.get("share"), row.get("count")] for row in display],
             hovertemplate="%{y}<br>Value: %{x:,.3~g}<br>Share: %{customdata[0]:.1%}<br>Records: %{customdata[1]:,}<extra></extra>",
@@ -213,7 +237,7 @@ def _rank_chart(result: AnalysisResult, title: str, subtitle: str, fact_ids: lis
         top_k=len(rows),
         disclosure=disclosure,
         figure=_figure_json(figure),
-        metadata={"category_count": result.summary.get("category_count")},
+        metadata={"category_count": result.summary.get("category_count"), "supports_share": True},
     )
 
 
@@ -223,9 +247,10 @@ def _distribution_chart(result: AnalysisResult, title: str, subtitle: str, fact_
         go.Bar(
             x=[row["label"] for row in rows],
             y=[row["count"] for row in rows],
-            marker={"color": PALETTE[1]},
+            marker={"color": PALETTE[1], "line": {"width": 0}, "cornerradius": 3},
             text=[format_number(row["count"]) for row in rows],
             textposition="outside",
+            textfont={"size": 11, "color": "#1f2933"},
             cliponaxis=False,
             hovertemplate="%{x}<br>Records: %{y:,}<extra></extra>",
         )
@@ -257,7 +282,12 @@ def _correlation_chart(result: AnalysisResult, title: str, subtitle: str, fact_i
             x=x,
             y=y,
             mode="markers",
-            marker={"color": PALETTE[0], "size": 7, "opacity": 0.62},
+            marker={
+                "color": PALETTE[0],
+                "size": 8,
+                "opacity": 0.72,
+                "line": {"width": 0.6, "color": "#ffffff"},
+            },
             hovertemplate="x: %{x:,.3~g}<br>y: %{y:,.3~g}<extra></extra>",
             name="Records",
         )
@@ -305,9 +335,10 @@ def _graph_degree_chart(result: AnalysisResult, title: str, subtitle: str, fact_
             x=[row["degree"] for row in display],
             y=[row["node"] for row in display],
             orientation="h",
-            marker={"color": PALETTE[4]},
+            marker={"color": PALETTE[4], "line": {"width": 0}, "cornerradius": 4},
             text=[format_number(row["degree"]) for row in display],
             textposition="outside",
+            textfont={"size": 11, "color": "#1f2933"},
             cliponaxis=False,
             customdata=[[row.get("in_degree"), row.get("out_degree")] for row in display],
             hovertemplate="%{y}<br>Total degree: %{x:,}<br>In: %{customdata[0]:,}<br>Out: %{customdata[1]:,}<extra></extra>",
@@ -339,9 +370,10 @@ def _graph_structure_chart(result: AnalysisResult, title: str, subtitle: str, fa
         go.Bar(
             x=[str(row["component_rank"]) for row in rows],
             y=[row["size"] for row in rows],
-            marker={"color": PALETTE[2]},
+            marker={"color": PALETTE[2], "line": {"width": 0}, "cornerradius": 3},
             text=[format_number(row["size"]) for row in rows],
             textposition="outside",
+            textfont={"size": 11, "color": "#1f2933"},
             cliponaxis=False,
             hovertemplate="Component %{x}<br>Nodes: %{y:,}<extra></extra>",
         )
@@ -373,9 +405,10 @@ def _missingness_chart(result: AnalysisResult, title: str, subtitle: str, fact_i
             x=[row["missing_rate"] for row in display],
             y=[row["field"] for row in display],
             orientation="h",
-            marker={"color": PALETTE[3]},
+            marker={"color": PALETTE[3], "line": {"width": 0}, "cornerradius": 4},
             text=[format_number(row["missing_rate"], percent=True) for row in display],
             textposition="outside",
+            textfont={"size": 11, "color": "#1f2933"},
             cliponaxis=False,
             hovertemplate="%{y}<br>Missing: %{x:.1%}<extra></extra>",
         )
@@ -423,26 +456,49 @@ def _base_layout(*, x_title: str, y_title: str, height: int) -> dict[str, Any]:
     return {
         "template": None,
         "height": height,
-        "margin": {"l": 72, "r": 48, "t": 18, "b": 70},
+        "margin": {"l": 88, "r": 56, "t": 28, "b": 64},
         "paper_bgcolor": "rgba(0,0,0,0)",
-        "plot_bgcolor": "#ffffff",
-        "font": {"family": "Inter, ui-sans-serif, system-ui, sans-serif", "size": 13, "color": "#252a31"},
-        "hoverlabel": {"font": {"family": "Inter, ui-sans-serif, system-ui, sans-serif"}},
+        "plot_bgcolor": "rgba(255,255,255,0.55)",
+        "font": {
+            "family": 'Avenir Next, Segoe UI, Candara, Calibri, sans-serif',
+            "size": 12,
+            "color": "#1f2933",
+        },
+        "hoverlabel": {
+            "bgcolor": "#1f2933",
+            "bordercolor": "#1f2933",
+            "font": {"family": 'Avenir Next, Segoe UI, sans-serif', "size": 12, "color": "#f5f7fa"},
+        },
         "xaxis": {
-            "title": {"text": x_title},
+            "title": {"text": x_title, "font": {"size": 12, "color": "#52606d"}},
             "showgrid": True,
-            "gridcolor": "#e7e9ee",
-            "zerolinecolor": "#aeb4bf",
+            "gridcolor": "rgba(31,41,51,0.08)",
+            "zeroline": True,
+            "zerolinecolor": "rgba(31,41,51,0.22)",
+            "zerolinewidth": 1,
+            "linecolor": "rgba(31,41,51,0.18)",
+            "tickfont": {"size": 11, "color": "#52606d"},
             "automargin": True,
         },
         "yaxis": {
-            "title": {"text": y_title},
+            "title": {"text": y_title, "font": {"size": 12, "color": "#52606d"}},
             "showgrid": False,
+            "linecolor": "rgba(31,41,51,0.18)",
+            "tickfont": {"size": 11, "color": "#52606d"},
             "automargin": True,
         },
-        "legend": {"orientation": "h", "yanchor": "bottom", "y": 1.02, "xanchor": "left", "x": 0},
+        "legend": {
+            "orientation": "h",
+            "yanchor": "bottom",
+            "y": 1.08,
+            "xanchor": "left",
+            "x": 0,
+            "bgcolor": "rgba(0,0,0,0)",
+            "font": {"size": 11},
+        },
         "hovermode": "closest",
         "showlegend": True,
+        "bargap": 0.28,
     }
 
 

@@ -146,7 +146,10 @@ def write_json(path: Path, value: Any) -> None:
 
 
 def script_json(value: Any) -> str:
-    return json.dumps(json_safe(value), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    payload = json.dumps(json_safe(value), ensure_ascii=False, separators=(",", ":"))
+    # JSON.parse reads \u003c as "<", but an HTML scanner sees no tag at all, so
+    # embedded values can neither close the script nor be rewritten as markup.
+    return payload.replace("<", "\\u003c")
 
 
 def find_json_object(text: str) -> dict[str, Any] | list[Any] | None:
