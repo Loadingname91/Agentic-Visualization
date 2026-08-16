@@ -157,6 +157,12 @@ def build_question_bank(task: TaskSpec, profile: SemanticProfile) -> list[Questi
 
 
 def _task_measure(fields: list[str], task_tokens: set[str]) -> str | None:
+    """Name the measure the task asks about, or ``None`` to count records.
+
+    Kept in step with the planner: a measure-shaped column name is not on its
+    own evidence that the task is about that measure, so questions default to
+    record volume unless the task mentions the field.
+    """
     if not fields:
         return None
     expanded = set(task_tokens)
@@ -167,11 +173,15 @@ def _task_measure(fields: list[str], task_tokens: set[str]) -> str | None:
     scored: list[tuple[int, int, str]] = []
     for index, field in enumerate(fields):
         tokens = set(field.lower().replace(".", " ").replace("_", " ").split())
+        if not tokens & expanded:
+            continue
         score = 4 * len(tokens & expanded)
         lower = field.lower()
         if any(token in lower for token in ("revenue", "sales", "amount", "value", "total", "count")):
             score += 1
         scored.append((score, -index, field))
+    if not scored:
+        return None
     scored.sort(reverse=True)
     return scored[0][2]
 

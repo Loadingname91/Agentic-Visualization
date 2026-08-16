@@ -181,6 +181,12 @@ def generate_report(workdir: Path) -> dict[str, Any]:
                 "charts": len(charts),
                 "audit_passed": generation_meta["final_audit_passed"],
                 "render_iterations": generation_meta["render_iterations"],
+                # Surfaced so a cloud run shows whether the broker was actually
+                # reached; without it a failed call is indistinguishable from a
+                # deterministic run in the submitted output.
+                "llm_planner_used": bool(planner_meta.get("llm_used")),
+                "llm_story_used": bool(story_meta.get("llm_used")),
+                "llm_error": planner_meta.get("llm_error") or story_meta.get("llm_error"),
             },
             ensure_ascii=False,
         ),

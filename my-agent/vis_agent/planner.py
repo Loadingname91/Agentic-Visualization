@@ -385,19 +385,34 @@ def _fields(table, semantic_type: str) -> list[str]:
 
 
 def _choose_measure(fields: list[str], task: TaskSpec, context: str = "") -> str | None:
+    """Pick a measure only when the task genuinely asks about one.
+
+    Returning ``None`` makes callers aggregate by record count, which is what
+    "how have publications changed" means when the entity is the row itself.
+    A measure-shaped name alone must not decide this: "CitationCount_CrossRef"
+    would otherwise capture every trend on a task about publication volume.
+    Documentation may rank competing measures but never introduces one.
+    """
     if not fields:
         return None
-    task_tokens = tokenize(f"{task.title} {task.body} {context}")
-    scored = []
-    for field in fields:
+    task_tokens = tokenize(f"{task.title} {task.body}")
+    context_tokens = tokenize(context)
+    scored: list[tuple[int, int, str]] = []
+    for index, field in enumerate(fields):
         field_tokens = tokenize(field.replace(".", " ").replace("_", " "))
-        score = 3 * len(field_tokens & task_tokens)
-        lower = field.lower()
-        if any(token in lower for token in ("count", "value", "amount", "total", "score", "revenue", "price")):
+        if not field_tokens & task_tokens:
+            continue
+        score = 3 * len(field_tokens & task_tokens) + len(field_tokens & context_tokens)
+        if any(
+            token in field.lower()
+            for token in ("count", "value", "amount", "total", "score", "revenue", "price")
+        ):
             score += 1
-        scored.append((score, field))
+        scored.append((score, -index, field))
+    if not scored:
+        return None
     scored.sort(reverse=True)
-    return scored[0][1]
+    return scored[0][2]
 
 
 def _compact_profile(profile: SemanticProfile) -> dict[str, Any]:

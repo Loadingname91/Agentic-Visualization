@@ -228,7 +228,7 @@ def _trend_facts(result: AnalysisResult, profile: SemanticProfile) -> list[Fact]
                 result,
                 kind="temporal_peak",
                 title=(
-                    f"{humanize_field(measure) if measure else 'Activity'} peaks at "
+                    f"{humanize_field(measure) if measure else 'Record count'} peaks at "
                     f"{format_number(peak_value)} in {peak_row['period']}"
                 ),
                 statement=f"The series reaches its highest value in {peak_row['period']} at {format_number(peak_value)} {unit or 'units'}.",
