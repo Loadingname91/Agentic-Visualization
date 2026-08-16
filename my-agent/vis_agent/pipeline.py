@@ -21,7 +21,7 @@ from .understand import understand_data
 from .utils import json_safe, write_json
 
 
-VERSION = "2.0.0"
+VERSION = "2.0.1"
 
 
 def generate_report(workdir: Path) -> dict[str, Any]:

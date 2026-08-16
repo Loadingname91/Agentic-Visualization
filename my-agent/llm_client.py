@@ -73,10 +73,10 @@ class ArenaChatClient:
 
 
 def make_llm_client(purpose: str) -> OpenAIChatClient | ArenaChatClient:
-    # Cloud: the arena worker injects VIS_ARENA_API_TOKEN + VIS_ARENA_JOB_ID and
-    # the agent routes model calls through the arena backend (no provider key
-    # needed). Local: you set OPENAI_API_KEY.
-    if os.environ.get("VIS_ARENA_API_TOKEN") and os.environ.get("VIS_ARENA_JOB_ID") and not os.environ.get("OPENAI_API_KEY"):
+    # Cloud jobs always use the arena broker. Prefer this even if a leftover
+    # OPENAI_API_KEY is present in the environment — submissions must not send
+    # provider keys, and the arena injects VIS_ARENA_API_TOKEN + VIS_ARENA_JOB_ID.
+    if os.environ.get("VIS_ARENA_API_TOKEN") and os.environ.get("VIS_ARENA_JOB_ID"):
         return ArenaChatClient(purpose)
     if not os.environ.get("OPENAI_API_KEY"):
         raise SystemExit(
