@@ -41,7 +41,7 @@ try:
 except Exception:
     sync_playwright = None
 
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 AGENT_NAME = "agentic-vis-generalist"
 
 CLOUD_MODEL = "global.anthropic.claude-haiku-4-5-20251001-v1:0"
@@ -576,23 +576,44 @@ def analyze_rows(dataset: dict[str, Any], understanding: dict[str, Any]) -> dict
     return out
 
 
+def _graph_field(obj: dict[str, Any], *candidates: str, default: Any = None) -> Any:
+    """Read a field with tolerant key matching (case / spacing variants)."""
+    if not isinstance(obj, dict):
+        return default
+    for key in candidates:
+        if key in obj and obj[key] not in (None, ""):
+            return obj[key]
+    lowered = {str(k).lower().replace(" ", "").replace("_", ""): v for k, v in obj.items()}
+    for key in candidates:
+        norm = key.lower().replace(" ", "").replace("_", "")
+        if norm in lowered and lowered[norm] not in (None, ""):
+            return lowered[norm]
+    return default
+
+
 def analyze_graph(dataset: dict[str, Any]) -> dict[str, Any]:
     nodes = dataset.get("nodes", [])
     edges = dataset.get("edges", [])
     ids = {}
     for i, n in enumerate(nodes):
-        nid = n.get("id", n.get("name", i)) if isinstance(n, dict) else i
+        nid = _graph_field(n, "id", "name", default=i) if isinstance(n, dict) else i
         ids[nid] = i
     degree = Counter()
     in_degree = Counter()
     out_degree = Counter()
     edge_types = Counter()
+    node_types = Counter()
+    for n in nodes:
+        if isinstance(n, dict):
+            ntype = _graph_field(n, "Node Type", "node_type", "nodeType", "type", "category", default="unknown")
+            node_types[str(ntype)] += 1
     for e in edges:
         if not isinstance(e, dict):
             continue
-        s = e.get("source", e.get("from", e.get("src")))
-        t = e.get("target", e.get("to", e.get("dst")))
-        etype = e.get("type", e.get("label", e.get("relationship", "unknown")))
+        s = _graph_field(e, "source", "from", "src")
+        t = _graph_field(e, "target", "to", "dst")
+        # MC1_graph.json uses "Edge Type" (with a space); older fixtures use "type".
+        etype = _graph_field(e, "Edge Type", "edge_type", "edgeType", "type", "label", "relationship", default="unknown")
         edge_types[str(etype)] += 1
         if s is not None:
             out_degree[s] += 1
@@ -605,11 +626,15 @@ def analyze_graph(dataset: dict[str, Any]) -> dict[str, Any]:
         node_name = str(node_id)
         idx = ids.get(node_id)
         if idx is not None and isinstance(nodes[idx], dict):
-            node_name = str(nodes[idx].get("label", nodes[idx].get("name", node_id)))
+            node_name = str(_graph_field(nodes[idx], "name", "label", "Name", "stage_name", default=node_id))
         top_degree.append({"x": node_name, "y": int(d)})
 
-    # Edge type distribution as category_value for better charts
+    # Prefer real edge-type labels; fall back to node types if edges lack a type field.
     edge_type_list = [{"x": str(k), "y": int(v)} for k, v in edge_types.most_common(12)]
+    node_type_list = [{"x": str(k), "y": int(v)} for k, v in node_types.most_common(12)]
+    category_value = edge_type_list
+    if len(edge_type_list) == 1 and edge_type_list[0]["x"] == "unknown" and node_type_list:
+        category_value = node_type_list
 
     return {
         "rows": len(nodes), "nodes": len(nodes), "edges": len(edges),
@@ -618,7 +643,8 @@ def analyze_graph(dataset: dict[str, Any]) -> dict[str, Any]:
         "source_concentration": [{"x": str(k), "y": int(v)} for k, v in out_degree.most_common(12)],
         "target_concentration": [{"x": str(k), "y": int(v)} for k, v in in_degree.most_common(12)],
         "edge_types": edge_type_list,
-        "category_value": edge_type_list,
+        "node_types": node_type_list,
+        "category_value": category_value,
         "preferred": {},
         "trend": [],
         "histogram": make_histogram(list(degree.values()), bins=10),
@@ -875,12 +901,23 @@ const REPORT = {payload_json};
 const COLORS = {palette_json};
 const esc = (s) => String(s).replace(/[&<>\"']/g, ch => ({{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;',"'":'&#39;'}}[ch]));
 const fmt = (x) => {{
-  if (x === null || x === undefined || Number.isNaN(Number(x))) return 'n/a';
-  const n = Number(x);
-  if (Math.abs(n) >= 1000000) return (n/1000000).toFixed(n % 1000000 ? 1 : 0) + 'M';
-  if (Math.abs(n) >= 1000) return n.toLocaleString();
-  return Number.isInteger(n) ? String(n) : n.toFixed(2).replace(/0+$/,'').replace(/\\.$/,'');
+  if (x === null || x === undefined) return 'n/a';
+  if (typeof x === 'string') {{
+    const trimmed = x.trim();
+    if (!trimmed) return 'n/a';
+    // Keep labels / bin names as text; only format pure numeric strings.
+    if (!/^-?\\d+(\\.\\d+)?$/.test(trimmed)) return trimmed;
+    x = Number(trimmed);
+  }}
+  if (typeof x === 'number') {{
+    if (Number.isNaN(x)) return 'n/a';
+    if (Math.abs(x) >= 1000000) return (x/1000000).toFixed(x % 1000000 ? 1 : 0) + 'M';
+    if (Math.abs(x) >= 1000) return x.toLocaleString();
+    return Number.isInteger(x) ? String(x) : x.toFixed(2).replace(/0+$/,'').replace(/\\.$/,'');
+  }}
+  return String(x);
 }};
+const cell = (x) => esc(fmt(x));
 const state = {{ category:'__ALL__', threshold:0 }};
 function allAnalysis() {{ return REPORT.analysis || {{}}; }}
 function filteredCategory() {{
@@ -962,7 +999,7 @@ function histChart(data,title) {{
 function tableHtml(rows) {{
   const arr=(rows||[]).slice(0,15); if(!arr.length) return '';
   const cols=Object.keys(arr[0]).slice(0,8);
-  return `<details open><summary>Inspect underlying values</summary><div style="overflow:auto;max-height:300px"><table class="detail-table"><thead><tr>${{cols.map(c=>`<th>${{esc(c)}}</th>`).join('')}}</tr></thead><tbody>${{arr.map(r=>`<tr>${{cols.map(c=>`<td>${{esc(fmt(r[c]))}}</td>`).join('')}}</tr>`).join('')}}</tbody></table></div></details>`;
+  return `<details open><summary>Inspect underlying values</summary><div style="overflow:auto;max-height:300px"><table class="detail-table"><thead><tr>${{cols.map(c=>`<th>${{esc(c)}}</th>`).join('')}}</tr></thead><tbody>${{arr.map(r=>`<tr>${{cols.map(c=>`<td>${{cell(r[c])}}</td>`).join('')}}</tr>`).join('')}}</tbody></table></div></details>`;
 }}
 function panel(id,title,caption,chart,insight,table) {{
   return `<article class="panel"><h2>${{esc(title)}}</h2><p class="caption">${{esc(caption)}}</p><div class="chart-wrap">${{chart}}</div><div class="insight">${{esc(insight)}}</div>${{table||''}}</article>`;
