@@ -52,6 +52,7 @@ def plan_analyses(
     deterministic = _deterministic_plan(bundle, profile, task, questions)
     payload = {
         "task": task.to_dict(),
+        "dataset_documentation": bundle.context_text(limit=4000) if bundle else "",
         "profile": _compact_profile(profile),
         "questions": [asdict(question) for question in questions],
         "knowledge": [rule.text for rule in knowledge.rules if rule.section in {"analysis_recipes", "question_templates", "semantic_rules"}],
@@ -109,6 +110,7 @@ def _deterministic_plan(
 ) -> list[AnalysisOp]:
     operations: list[AnalysisOp] = []
     primary = profile.primary_table
+    context = bundle.context_text(limit=4000) if bundle else ""
     by_family: dict[str, list[Question]] = {}
     for question in questions:
         by_family.setdefault(question.family, []).append(question)
@@ -121,7 +123,7 @@ def _deterministic_plan(
         temporal = _fields(table, "temporal")
         categorical = _fields(table, "categorical")
         quantitative = _fields(table, "quantitative")
-        measure = _choose_measure(quantitative, task)
+        measure = _choose_measure(quantitative, task, context)
 
         if temporal:
             operations.append(
@@ -235,7 +237,7 @@ def _deterministic_plan(
                         "left_on": relationship.left_field,
                         "right_on": relationship.right_field,
                         "dimension": right_dimensions[0],
-                        "measure": _choose_measure(left_measures, task) if left_measures else None,
+                        "measure": _choose_measure(left_measures, task, context) if left_measures else None,
                         "aggregation": "sum" if left_measures else "count",
                         "top_k": 15,
                     },
@@ -382,10 +384,10 @@ def _fields(table, semantic_type: str) -> list[str]:
     return [field.name for field in candidates]
 
 
-def _choose_measure(fields: list[str], task: TaskSpec) -> str | None:
+def _choose_measure(fields: list[str], task: TaskSpec, context: str = "") -> str | None:
     if not fields:
         return None
-    task_tokens = tokenize(f"{task.title} {task.body}")
+    task_tokens = tokenize(f"{task.title} {task.body} {context}")
     scored = []
     for field in fields:
         field_tokens = tokenize(field.replace(".", " ").replace("_", " "))

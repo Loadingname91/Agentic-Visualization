@@ -270,13 +270,21 @@ def _methodology(
     return (
         f'<div class="method-grid">'
         f'<div><h3>Scope</h3><p>{len(files)} supported file(s) were normalized into {len(bundle.tables)} table(s) and {len(bundle.graphs)} graph(s). '
-        f'The primary table is <code>{html.escape(profile.primary_table or "none")}</code>; {relations} high-confidence cross-table relationship(s) were inferred.</p></div>'
+        f'The primary table is <code>{html.escape(profile.primary_table or "none")}</code>; {relations} high-confidence cross-table relationship(s) were inferred.'
+        f'{_context_note(bundle)}</p></div>'
         f'<div><h3>Execution</h3><p>{verified} typed analyses passed deterministic verification and {failed} failed safely. '
         f'The LLM, when available, selected operations and story order but did not calculate chart values.</p></div>'
         f'<div><h3>Display</h3><p>Charts are rendered with a locally inlined Plotly runtime. Category views may use top-k for readability; disclosures state when data are truncated. Hover, zoom, range selection, reset controls, and evidence tables remain available offline.</p></div>'
         f'<div><h3>Warnings</h3><ul>{warning_html}</ul></div>'
         f'</div><details><summary>Input file manifest</summary>{_rows_table(file_rows, limit=50)}</details>'
     )
+
+
+def _context_note(bundle: DatasetBundle) -> str:
+    if not bundle.documents:
+        return ""
+    names = ", ".join(html.escape(name) for name in sorted(bundle.documents)[:4])
+    return f' Field meanings were read from {names}, which informed naming and analysis choices but supplied no computed values.'
 
 
 def _fact_table(facts: list[Fact]) -> str:

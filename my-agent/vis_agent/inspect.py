@@ -11,6 +11,8 @@ from .utils import normalize_scalar, slugify, unique_name
 
 
 SUPPORTED_EXTENSIONS = {".csv", ".tsv", ".json", ".jsonl", ".ndjson"}
+# Prose files describe fields and domain meaning. They are read as context only.
+DOCUMENT_EXTENSIONS = {".md", ".markdown", ".txt", ".rst"}
 
 
 def inspect_dataset(data_dir: Path) -> DatasetBundle:
@@ -34,6 +36,21 @@ def inspect_dataset(data_dir: Path) -> DatasetBundle:
             size_bytes=int(path.stat().st_size),
         )
         bundle.manifest.append(entry)
+        if suffix in DOCUMENT_EXTENSIONS:
+            try:
+                text = path.read_text(encoding="utf-8", errors="replace").strip()
+            except Exception as exc:
+                entry.status = "error"
+                entry.notes.append(str(exc))
+                continue
+            if text:
+                bundle.documents[str(path.relative_to(data_dir))] = text
+                entry.status = "context"
+                entry.notes.append("Read as domain context; not analysed as a table.")
+            else:
+                entry.status = "ignored"
+                entry.notes.append("Empty document.")
+            continue
         if suffix not in SUPPORTED_EXTENSIONS:
             entry.status = "ignored"
             entry.notes.append(f"Unsupported extension: {suffix or '(none)'}")
@@ -63,6 +80,10 @@ def _media_type(suffix: str) -> str:
         ".json": "application/json",
         ".jsonl": "application/x-ndjson",
         ".ndjson": "application/x-ndjson",
+        ".md": "text/markdown",
+        ".markdown": "text/markdown",
+        ".txt": "text/plain",
+        ".rst": "text/x-rst",
     }.get(suffix, "application/octet-stream")
 
 

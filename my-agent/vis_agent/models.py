@@ -85,6 +85,12 @@ class DatasetBundle:
     graphs: dict[str, GraphAsset] = field(default_factory=dict)
     manifest: list[FileManifestEntry] = field(default_factory=list)
     warnings: list[str] = field(default_factory=list)
+    # Prose shipped alongside the data (data dictionaries, README notes). These
+    # are never analysed as tables; they only supply naming and domain context.
+    documents: dict[str, str] = field(default_factory=dict)
+
+    def context_text(self, *, limit: int = 6000) -> str:
+        return "\n\n".join(f"# {name}\n{text}" for name, text in self.documents.items())[:limit]
 
     def public_dict(self) -> dict[str, Any]:
         return {
@@ -93,6 +99,7 @@ class DatasetBundle:
             "graphs": {k: v.public_dict() for k, v in self.graphs.items()},
             "manifest": [asdict(x) for x in self.manifest],
             "warnings": list(self.warnings),
+            "documents": {name: text[:1200] for name, text in self.documents.items()},
         }
 
 
