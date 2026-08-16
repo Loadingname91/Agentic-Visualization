@@ -1,0 +1,9 @@
+[
+  {"id":"chart.time","text":"Use a line chart for ordered temporal trends; keep the x-axis chronological and expose a range slider when useful.","tags":["temporal"],"priority":5},
+  {"id":"chart.rank","text":"Use a sorted horizontal bar chart for rankings, especially when labels are long; show important values directly.","tags":["categorical"],"priority":5},
+  {"id":"chart.distribution","text":"Use a histogram or box plot for distributions and disclose the binning or summary method.","tags":["quantitative"],"priority":4},
+  {"id":"chart.relationship","text":"Use a scatter plot for two quantitative variables; include units, sample size, and a non-causal interpretation.","tags":["quantitative"],"priority":4},
+  {"id":"chart.topk","text":"When a category has many values, use top-k plus a clear truncation disclosure instead of unreadable labels.","tags":["categorical","always"],"priority":5},
+  {"id":"chart.accessibility","text":"Use an accessible palette, text labels, descriptive titles, hover details, and HTML evidence tables.","tags":["always","accessibility"],"priority":5},
+  {"id":"chart.offline","text":"Bundle every script, style, dataset, and asset inside the final HTML; do not make runtime network requests.","tags":["always","offline"],"priority":5}
+]

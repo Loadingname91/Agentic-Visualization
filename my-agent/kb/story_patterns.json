@@ -1,0 +1,6 @@
+[
+  {"id":"story.arc","text":"Prefer the sequence context → main finding → supporting comparison → exception → implication → methodology.","tags":["always"],"priority":5},
+  {"id":"story.claims","text":"Every quantitative narrative claim must link to a verified fact; interpretation must be clearly separated from calculation.","tags":["always","grounding"],"priority":5},
+  {"id":"story.coverage","text":"Place required-question answers before optional discoveries and make their values visible, not only available on hover.","tags":["always","qa"],"priority":5},
+  {"id":"story.concise","text":"Avoid repeating the same fact across headline, KPI, chart caption, and payoff unless repetition improves orientation.","tags":["always"],"priority":3}
+]

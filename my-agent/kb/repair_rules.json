@@ -1,0 +1,7 @@
+[
+  {"id":"repair.labels","text":"For label overlap, reduce visible labels, switch to horizontal bars, wrap labels, or apply top-k.","tags":["categorical","repair"],"priority":5},
+  {"id":"repair.mobile","text":"For mobile overflow, stack panels, remove fixed widths, and use responsive Plotly sizing.","tags":["always","repair"],"priority":5},
+  {"id":"repair.coverage","text":"For unanswered required questions, add a verified answer card or evidence table; never invent an answer.","tags":["always","repair","qa"],"priority":5},
+  {"id":"repair.claim","text":"For unsupported wording, replace it with a statement generated directly from the linked fact.","tags":["always","repair","grounding"],"priority":5},
+  {"id":"repair.interaction","text":"For broken filters, update charts, KPI text, annotations, and evidence tables from one shared state.","tags":["always","repair","interaction"],"priority":4}
+]

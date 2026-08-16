@@ -1,0 +1,7 @@
+[
+  {"id":"sem.year","text":"Treat integer values in a plausible year range as temporal years, never as Unix nanosecond timestamps.","tags":["temporal","always"],"priority":5},
+  {"id":"sem.identifier","text":"Do not aggregate identifiers as measures; use them for keys, entity counts, joins, or labels.","tags":["identifier","always"],"priority":5},
+  {"id":"sem.percent","text":"Record whether percentage-like measures use a 0–1 or 0–100 scale before displaying or aggregating them.","tags":["quantitative","percentage"],"priority":5},
+  {"id":"sem.multi_table","text":"Preserve multiple tables and inferred key relationships instead of flattening unrelated grains into one table.","tags":["multi_table"],"priority":5},
+  {"id":"sem.graph","text":"For graph data, identify source and target fields and preserve node and edge attributes as separate canonical tables.","tags":["graph"],"priority":5}
+]

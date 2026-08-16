@@ -3,6 +3,11 @@
 
 # Local test run outputs (generated artifacts, logs, scores)
 .vis-arena/
+demo_workdir/dist/
+demo_workdir/source/
+demo_workdir/generation.json
+demo_workdir/evaluation.json
+agent-info.json
 
 # Python
 __pycache__/

@@ -8,3 +8,7 @@ playwright==1.60.0
 # Common data/graph libraries (the example agent may reach for these).
 networkx>=3.0
 pandas>=2.0
+# v2 pipeline: Plotly figures (JS runtime inlined into dist/index.html) and
+# YAML frontmatter parsing for task.md.
+plotly>=6.0
+PyYAML>=6.0

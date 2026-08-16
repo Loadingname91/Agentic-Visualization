@@ -1,0 +1,8 @@
+[
+  {"id":"analysis.temporal","text":"Use chronological aggregation, peak/trough, start-to-end change, and largest adjacent change for temporal measures.","tags":["temporal"],"priority":5},
+  {"id":"analysis.category","text":"Use sorted group aggregation, top share, concentration, and gap-to-second for categorical comparisons.","tags":["categorical"],"priority":5},
+  {"id":"analysis.distribution","text":"Use quantiles, histogram bins, skew indicators, and outlier counts for quantitative distributions.","tags":["quantitative"],"priority":4},
+  {"id":"analysis.correlation","text":"Compute relationships deterministically from paired non-null values and report sample size with the coefficient.","tags":["quantitative"],"priority":4},
+  {"id":"analysis.graph","text":"Use degree, components, density, and centrality summaries for graph structure; keep direction explicit when available.","tags":["graph"],"priority":5},
+  {"id":"analysis.join","text":"Validate table grain and key coverage before executing a cross-table join or aggregation.","tags":["multi_table"],"priority":5}
+]

@@ -1,0 +1,9 @@
+[
+  {"id":"q.scale","text":"Always make the dataset scale and scope directly answerable.","tags":["always"],"priority":5},
+  {"id":"q.rank","text":"For categorical dimensions, ask which group leads, by how much, and what share it represents.","tags":["categorical"],"priority":4},
+  {"id":"q.time","text":"For temporal data, ask when the peak occurs, how the series changes, and where the largest period-to-period shift occurs.","tags":["temporal"],"priority":5},
+  {"id":"q.exception","text":"Look for a subgroup, period, or entity that contradicts the overall pattern.","tags":["always","discovery"],"priority":4},
+  {"id":"q.relationship","text":"When two measures exist, ask whether their relationship is strong enough to be meaningful and disclose that correlation is not causation.","tags":["quantitative"],"priority":3},
+  {"id":"q.graph","text":"For graph data, ask which nodes are hubs, whether connectivity is concentrated, and whether components or bridges matter.","tags":["graph"],"priority":5},
+  {"id":"q.quality","text":"Make important missingness, duplicates, truncation, and exclusions answerable in the methodology.","tags":["always","quality"],"priority":4}
+]
